@@ -38,12 +38,13 @@ export async function signInWithEmail(email, password) {
 }
 
 export async function signUpClient({ email, password, fullName }) {
+  const redirectTo = `${window.location.origin}${window.location.pathname}`;
   const { data, error } = await supabase.auth.signUp({
     email,
     password,
     options: {
       data: { full_name: fullName },
-      emailRedirectTo: 'https://jessicanaildesign.netlify.app/',
+      emailRedirectTo: redirectTo,
     },
   });
   if (error) throw error;
