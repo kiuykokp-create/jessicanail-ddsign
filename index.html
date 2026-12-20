@@ -1,127 +1,210 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>JESSICA NAILS DESIGN PLANILHA</title><meta name="theme-color" content="#c98f8a"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="JESSICA NAILS">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jessica Nails Design</title>
+<meta name="theme-color" content="#c98f8a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="JESSICA NAILS">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#faf5f0;--ink:#4a3a33;--rose:#c98f8a;--nude:#f1e3d6;--brown:#8b6f5e;--line:#eadccf;color-scheme:light}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px Inter,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 90px}
-header{background:linear-gradient(135deg,#f6e6dc,#e9c9c2);padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
-.br b{font:700 24px 'Cormorant Garamond',serif;letter-spacing:2px;display:block;color:#6b4a40}.br small{letter-spacing:6px;font-size:11px;color:var(--brown)}
-.hdr-r{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-#sv{font-size:13px;background:#fff9;padding:6px 10px;border-radius:20px}#sv.e{background:#f8c9c4;color:#900}
-main{max-width:1000px;margin:auto;padding:14px}h2{font:700 26px 'Cormorant Garamond',serif;margin:6px 0 12px}h3{margin:16px 0 8px;color:var(--brown)}
-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;padding:6px 6px calc(6px + env(safe-area-inset-bottom));z-index:5}
-nav button{flex:1;border:0;background:none;padding:8px 2px;font:600 12px Inter;color:var(--brown);border-radius:12px}nav button.on{background:var(--nude);color:#6b4a40}nav span{display:block;font-size:20px}
-button,.bt a{font:600 14px Inter;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:12px;cursor:pointer;min-height:42px}
-.sm{padding:6px 10px;min-height:34px;font-size:13px}
-.pri{background:var(--rose);color:#fff;border-color:var(--rose);font-size:17px;padding:14px 20px}.dg{color:#b3261e}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.c{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}.c small{color:var(--brown);display:block}.c b{font-size:22px}
-.ap{background:#fff;border:1px solid var(--line);border-left:6px solid;border-radius:14px;padding:12px;margin:8px 0}.ap small{display:block;color:var(--brown)}
-.bd{color:#fff;font-size:12px;padding:2px 8px;border-radius:10px}.p1{background:#6a994e}.p0{background:#c98f8a}.bt{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.bt button{padding:6px 10px;min-height:34px;font-size:13px}
-.gr{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.gr i{text-align:center;font-size:12px;color:var(--brown);font-style:normal}
-.gr>div{background:#fff;border:1px solid var(--line);border-radius:10px;min-height:68px;padding:4px;font-size:12px;cursor:pointer;overflow:hidden}.gr>div.t{border:2px solid var(--rose)}.gr>div.o{background:#f3ece6;opacity:.7}.gr>div.h{background:#fdecea}
-.dt{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:2px}.wk{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px}.wk>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;font-size:13px;cursor:pointer}
-.tb{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0;align-items:center}.sl{display:inline-block;margin:3px;background:#e8f2e3;border-color:#bcd7b0;padding:6px 10px;min-height:0}
-input,select,textarea{font:16px Inter;padding:10px;border:1px solid var(--line);border-radius:10px;width:100%;background:#fff;color:var(--ink)}label{display:block;font-size:13px;color:var(--brown);margin:8px 0 2px}
-.mb{position:fixed;inset:0;background:#0006;display:flex;align-items:flex-end;justify-content:center;z-index:9}.md{background:var(--bg);width:100%;max-width:560px;max-height:92vh;overflow:auto;padding:16px;border-radius:20px 20px 0 0}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bar{background:var(--rose);height:10px;border-radius:6px}.row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
-@media(min-width:700px){.mb{align-items:center}.md{border-radius:20px}}
-</style></head><body>
+:root{
+  --bg:#fcf8f5;--card:#ffffff;--ink:#3e2f28;--muted:#8a7266;
+  --rose:#c98f8a;--rose-d:#b1746f;--rose-l:#f5e7e4;--nude:#f3e8df;
+  --line:#ede1d6;--ok:#5f8d4e;--ok-l:#eaf3e6;--warn:#c0504d;--shadow:0 8px 28px rgba(74,58,51,.06);
+  --r:18px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 110px}
+header{position:sticky;top:0;z-index:10;background:rgba(252,248,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.brand{cursor:pointer}.brand b{font:700 22px 'Cormorant Garamond',serif;letter-spacing:1.5px;display:block;color:#5a3d34;line-height:1}.brand small{letter-spacing:4px;font-size:10px;color:var(--muted);text-transform:uppercase}
+.hdr-r{display:flex;align-items:center;gap:8px}
+.pill-btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font:600 13px Inter;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.pill-btn.pri{background:var(--rose);color:#fff;border-color:var(--rose)}
+.pill-btn.pri:hover{background:var(--rose-d)}
+main{max-width:960px;margin:0 auto;padding:16px}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;margin:0 0 8px;color:#4f352c}
+h1{font-size:32px;line-height:1.1}h2{font-size:26px}h3{font-size:21px;margin-top:18px}
+p{margin:6px 0;color:var(--muted)}
+.hero{background:linear-gradient(135deg,#f8ece6 0%,#edd1ca 100%);border-radius:24px;padding:24px 20px;margin-bottom:20px;box-shadow:var(--shadow)}
+.hero p{color:#6a5146;max-width:520px;font-size:15px}
+.hero .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.svc-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:transform .15s}
+.svc-card.in-cart{border-color:var(--rose);background:#fff9f8}
+.svc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.svc-name{font:600 16px Inter;color:var(--ink)}
+.svc-meta{font-size:13px;color:var(--muted);margin-top:2px}
+.svc-price{font:700 17px Inter;color:#6b4a40;white-space:nowrap}
+.btn{font:600 14px Inter;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:12px;cursor:pointer;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn.pri{background:var(--rose);color:#fff;border-color:var(--rose)}.btn.pri:hover{background:var(--rose-d)}
+.btn.soft{background:var(--rose-l);color:#6b4a40;border-color:#e9d0ca}
+.btn.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.btn.dg{color:var(--warn);border-color:#f0d4d3;background:#fff8f8}
+.btn.sm{padding:6px 10px;min-height:34px;font-size:13px;border-radius:10px}
+.btn.full{width:100%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
+.cards-stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}
+.stat small{color:var(--muted);display:block;font-size:12px}.stat b{font-size:22px;color:#4f352c}
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+.stamp{aspect-ratio:1;border-radius:14px;border:1.5px dashed #d8c2b7;display:flex;align-items:center;justify-content:center;font-size:20px;color:#cbb2a6;background:#fdfaf7}
+.stamp.on{border:1.5px solid var(--rose);background:var(--rose-l);color:var(--rose-d)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;background:var(--nude);color:#6b4a40}
+.badge.ok{background:var(--ok-l);color:var(--ok)}.badge.warn{background:#fdecea;color:var(--warn)}.badge.rose{background:var(--rose-l);color:var(--rose-d)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.slot{padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;font:600 13px Inter;cursor:pointer}
+.slot.on{background:var(--rose);color:#fff;border-color:var(--rose)}
+input,select,textarea{width:100%;font:15px Inter;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin:10px 0 4px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.g2{grid-template-columns:1fr}}
+.tb{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.cart-bar{position:fixed;left:12px;right:12px;bottom:76px;z-index:12;max-width:560px;margin:0 auto;background:#4f352c;color:#fff;border-radius:18px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 12px 30px rgba(0,0,0,.18);cursor:pointer}
+.cart-bar b{font-size:15px}.cart-bar small{color:#e6d4cb;display:block;font-size:12px}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:15;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;border:0;background:none;padding:6px 2px;font:600 11px Inter;color:var(--muted);border-radius:12px;cursor:pointer}
+nav button.on{background:var(--rose-l);color:#5a3d34}nav span{display:block;font-size:19px;margin-bottom:2px}
+.mb{position:fixed;inset:0;background:rgba(30,20,16,.45);display:flex;align-items:flex-end;justify-content:center;z-index:30}
+.md{background:var(--bg);width:100%;max-width:560px;max-height:92vh;overflow:auto;padding:18px;border-radius:24px 24px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.15)}
+@media(min-width:700px){.mb{align-items:center}.md{border-radius:24px}}
+.ap{background:#fff;border:1px solid var(--line);border-left:5px solid var(--rose);border-radius:14px;padding:12px;margin:8px 0}
+.ap small{display:block;color:var(--muted)}
+.footer-admin{text-align:center;margin:30px 0 10px;font-size:12px;color:#b49c90}
+.footer-admin button{background:none;border:0;color:#b49c90;font:500 12px Inter;cursor:pointer;text-decoration:underline}
+.toast{position:fixed;top:70px;left:50%;transform:translateX(-50%);background:#3e2f28;color:#fff;padding:10px 16px;border-radius:999px;font:600 13px Inter;z-index:50;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.chip{padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 13px Inter;color:var(--muted);cursor:pointer}
+.chip.on{background:#4f352c;color:#fff;border-color:#4f352c}
+</style>
+</head>
+<body>
 <header>
-  <div class="br"><b>JESSICA NAILS DESIGN</b><small>PLANILHA</small></div>
+  <div class="brand" data-a="go" data-t="cat">
+    <b>JESSICA NAILS DESIGN</b>
+    <small id="subTitle">Estúdio de Unhas</small>
+  </div>
   <div class="hdr-r">
-    <span id="sv">Carregando...</span>
-    <button class="sm" id="authBtn" data-a="authModal">Entrar</button>
+    <button class="pill-btn" id="hdrAuth" data-a="authModal">Entrar</button>
   </div>
 </header>
-<main id="app"></main><nav id="nv"></nav><div id="m"></div>
+
+<main id="app"></main>
+<div id="cartBar"></div>
+<nav id="nv"></nav>
+<div id="m"></div>
 
 <script type="module" src="./supabase-config.js"></script>
 <script>
-const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0'),iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`,pd=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)},br=s=>s?s.split('-').reverse().join('/'):'',R=v=>(+v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'}),tm=t=>{const[h,m]=String(t||'00:00').split(':');return(+h||0)*60+(+m||0)},ft=m=>pad(Math.floor(m/60))+':'+pad(m%60),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6),dg=s=>String(s||'').replace(/\D/g,''),today=()=>iso(new Date());
-const DOW=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'],MES=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
-const STS=['Agendado','Confirmado','Em atendimento','Concluído','Cancelado','Cliente não compareceu'],SC={Agendado:'#b08968',Confirmado:'#6a994e','Em atendimento':'#3d85c6',Concluído:'#8e7cc3',Cancelado:'#aaa','Cliente não compareceu':'#c0504d'},PMS=['Pix','Dinheiro','Cartão de débito','Cartão de crédito','Outra'];
-let db,idb,S={tab:'ini',v:'mes',cur:today(),q:'',a:'',b:'',cf:0},sbSession=null,sbProfile=null,sbIsAdmin=false;
-const def=()=>({clients:[],appts:[],blocks:[],holidays:[],settings:{days:[1,2,3,4,5,6],start:'08:00',end:'18:00',bs:'12:00',be:'13:00',slot:30},services:[['Manicure',40,45],['Pedicure',45,60],['Mãos',40,45],['Pés',45,60],['Mãos e pés',80,105],['Esmaltação em gel — mãos',80,60],['Esmaltação em gel — pés',80,60],['Esmaltação em gel — mãos e pés',150,120],['Alongamento de unhas',180,150],['Manutenção de alongamento',120,120],['Remoção de gel',40,30],['Nail art',20,30]].map(([n,p,d])=>({id:uid(),n,p,d}))});
-const idbOpen=()=>new Promise((ok,no)=>{const r=indexedDB.open('jessica-nails-design',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0'),
+iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`,
+br=s=>s?s.split('-').reverse().join('/'):'',
+R=v=>(+v||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'}),
+tm=t=>{const[h,m]=String(t||'00:00').split(':');return(+h||0)*60+(+m||0)},
+ft=m=>pad(Math.floor(m/60))+':'+pad(m%60),
+esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),
+uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6),
+dg=s=>String(s||'').replace(/\D/g,''),today=()=>iso(new Date());
+
+const STS=['Agendado','Confirmado','Em atendimento','Concluído','Cancelado'];
+const SC={Agendado:'#b08968',Confirmado:'#5f8d4e','Em atendimento':'#3d85c6',Concluído:'#7e6bc4',Cancelado:'#aaa'};
+const DOW=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+
+let db,idb,cart=[],appliedCoupon=null,sbSession=null,sbProfile=null;
+let S={mode:'client',tab:'cat',cur:today(),selSlot:'',q:'',aTab:'ag',aDate:today(),aName:'',aPhone:''};
+
+const def=()=>({
+  services:[
+    ['Manicure',40,45,'Cutilagem e esmaltação tradicional'],
+    ['Pedicure',45,60,'Cuidado completo para os pés'],
+    ['Mãos e pés',80,105,'Combo clássico completo'],
+    ['Esmaltação em gel — mãos',80,60,'Brilho intenso e alta durabilidade'],
+    ['Esmaltação em gel — pés',80,60,'Acabamento em gel duradouro'],
+    ['Esmaltação em gel — mãos e pés',150,120,'Combo em gel completo'],
+    ['Alongamento de unhas',180,150,'Estrutura natural e resistente'],
+    ['Manutenção de alongamento',120,120,'Renovação e nivelamento'],
+    ['Remoção de gel',40,30,'Remoção segura e hidratação'],
+    ['Nail art',20,30,'Decoração personalizada']
+  ].map(([n,p,d,desc])=>({id:uid(),n,p,d,desc,active:true})),
+  coupons:[
+    {id:uid(),code:'BEMVINDA10',type:'pct',value:10,active:true,desc:'10% OFF na primeira visita'},
+    {id:uid(),code:'FIDELIDADE20',type:'fix',value:20,active:true,desc:'R$ 20 OFF para clientes VIP'}
+  ],
+  loyalty:{goal:10,reward:'1 Manicure ou R$ 40 OFF'},
+  settings:{days:[1,2,3,4,5,6],start:'08:00',end:'18:00',bs:'12:00',be:'13:00',slot:30},
+  clients:[],
+  appts:[]
+});
+
+const idbOpen=()=>new Promise((ok,no)=>{const r=indexedDB.open('jessica-nails-v2',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const idbGet=()=>new Promise((ok,no)=>{const r=idb.transaction('kv').objectStore('kv').get('db');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const idbPut=v=>new Promise((ok,no)=>{const t=idb.transaction('kv','readwrite');t.objectStore('kv').put(v,'db');t.oncomplete=ok;t.onerror=()=>no(t.error)});
-const st=(t,e)=>{$('#sv').textContent=t;$('#sv').className=e?'e':''};let tmr;
-function save(){st('Salvando...');clearTimeout(tmr);tmr=setTimeout(async()=>{try{await idbPut(JSON.parse(JSON.stringify(db)));st(sbSession?'✓ Salvo + Supabase':'✓ Salvo local')}catch(e){st('⚠ Erro ao salvar! Faça um backup',1)}},150)}
-function easter(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451);return new Date(y,Math.floor((h+l-7*m+114)/31)-1,(h+l-7*m+114)%31+1)}
-const hc={};function hol(y){const e=easter(+y),o=n=>{const d=new Date(e);d.setDate(d.getDate()+n);return iso(d)},m={};[['01-01','Confraternização Universal'],['04-21','Tiradentes'],['05-01','Dia do Trabalho'],['09-07','Independência'],['10-12','N. Sra. Aparecida'],['11-02','Finados'],['11-15','Proclamação da República'],['11-20','Consciência Negra'],['12-25','Natal']].forEach(([k,n])=>m[y+'-'+k]=n);m[o(-48)]='Carnaval';m[o(-47)]='Carnaval';m[o(-2)]='Sexta-feira Santa';m[o(60)]='Corpus Christi';return m}
-const H=d=>(hc[d.slice(0,4)]??=hol(d.slice(0,4)))[d],CH=d=>db.holidays.find(h=>h.d===d),HN=d=>H(d)||CH(d)?.n||'';
-const act=()=>db.appts.filter(a=>a.st!=='Cancelado'),bal=a=>Math.max(0,a.v-a.paid),srt=(a,b)=>(a.date+a.s).localeCompare(b.date+b.s),sum=(l,k)=>l.reduce((s,x)=>s+(+x[k]||0),0);
-const pay=a=>a.st==='Cancelado'?'Cancelado':a.v>0&&a.paid>=a.v?'Pago':a.paid>0?(a.sinal?'Sinal pago':'Pago parcialmente'):'Não pago';
-function slots(d){const s=db.settings;if(!s.days.includes(pd(d).getDay())||H(d)||CH(d)||db.blocks.some(b=>b.d===d&&!b.s))return[];const r=[],ap=act().filter(a=>a.date===d);for(let m=tm(s.start);m+s.slot<=tm(s.end);m+=s.slot){const e=m+s.slot;if(m<tm(s.be)&&e>tm(s.bs))continue;if(db.blocks.some(b=>b.d===d&&b.s&&m<tm(b.e)&&e>tm(b.s)))continue;if(ap.some(a=>m<tm(a.e)&&e>tm(a.s)))continue;r.push(ft(m))}return r}
-function check(o,id){const er=[],w=[],s=db.settings;if(!o.name)er.push('Informe o nome da cliente.');if(!o.date)er.push('Informe a data.');if(!o.s||!o.e)er.push('Informe início e término.');if(o.v<0||o.paid<0)er.push('Valores não podem ser negativos.');if(o.paid>o.v)er.push('O valor pago é maior que o valor do serviço.');if(o.s&&o.e&&tm(o.e)<=tm(o.s))er.push('O término precisa ser depois do início.');if(er.length)return{er,w};const x=tm(o.s),y=tm(o.e);
-if(o.st!=='Cancelado'){act().filter(a=>a.id!==id&&a.date===o.date).forEach(a=>{if(x<tm(a.e)&&y>tm(a.s))er.push(`Conflito de horário com ${a.name} (${a.s}–${a.e}).`);else if(a.name.toLowerCase()===o.name.toLowerCase())w.push('Esta cliente já tem outro horário neste dia.')});
-if(!s.days.includes(pd(o.date).getDay()))w.push('Este dia da semana é de folga.');if(HN(o.date))w.push('Dia de feriado/folga: '+HN(o.date));db.blocks.filter(b=>b.d===o.date&&(!b.s||(x<tm(b.e)&&y>tm(b.s)))).forEach(b=>w.push('Horário bloqueado: '+(b.m||'bloqueio')));if(x<tm(s.be)&&y>tm(s.bs))w.push('Cai no intervalo de descanso/almoço.');if(x<tm(s.start)||y>tm(s.end))w.push('Fora do horário de atendimento.')}return{er,w}}
-const card=a=>`<div class="ap" style="border-left-color:${SC[a.st]||'#b08968'}"><b>${a.date!==S.cur&&S.tab!=='ag'?br(a.date)+' · ':''}${a.s}–${a.e}</b> ${esc(a.name)}<small>${esc(a.sv)} · ${R(a.v)}</small><div><span class="bd" style="background:${SC[a.st]||'#b08968'}">${esc(a.st)}</span> <span class="bd p${pay(a)==='Pago'?1:0}">${pay(a)}</span>${bal(a)&&a.st!=='Cancelado'?` falta <b>${R(bal(a))}</b>`:''}</div><div class="bt">${[['conf','Confirmar'],['done','Concluir'],['paid','Pago total'],['edit','Editar / pagamento'],['zap','WhatsApp'],['cancel','Cancelar']].map(([k,t])=>`<button data-a="${k}" data-id="${a.id}">${t}</button>`).join('')}</div></div>`;
-const modal=h=>$('#m').innerHTML=`<div class="mb"><div class="md">${h}</div></div>`,fld=(l,n,v='',t='text',x='')=>`<div><label>${l}</label><input name="${n}" type="${t}" value="${esc(v)}" ${x}></div>`,sel=(l,n,o,v)=>`<div><label>${l}</label><select name="${n}">${o.map(x=>`<option ${x==v?'selected':''}>${esc(x)}</option>`).join('')}</select></div>`;
 
-function updateAuthUI(){
-  const btn=$('#authBtn');
-  if(!btn)return;
-  if(sbSession){btn.textContent=sbIsAdmin?'Admin (Sair)':'Sair';btn.dataset.a='sbLogout'}
-  else{btn.textContent='Entrar';btn.dataset.a='authModal'}
+let toastT;
+function toast(msg){
+  document.querySelector('.toast')?.remove();
+  const el=document.createElement('div');el.className='toast';el.textContent=msg;document.body.appendChild(el);
+  clearTimeout(toastT);toastT=setTimeout(()=>el.remove(),2600);
+}
+async function save(){try{await idbPut(JSON.parse(JSON.stringify(db)))}catch(e){}}
+
+function actAppts(){return db.appts.filter(a=>a.st!=='Cancelado')}
+function cartTotals(){
+  const sub=cart.reduce((s,x)=>s+(+x.p||0),0);
+  const dur=cart.reduce((s,x)=>s+(+x.d||0),0);
+  let disc=0;
+  if(appliedCoupon){
+    disc=appliedCoupon.type==='pct'?sub*(appliedCoupon.value/100):appliedCoupon.value;
+    disc=Math.min(sub,Math.max(0,disc));
+  }
+  return {sub,dur,disc,total:Math.max(0,sub-disc)};
+}
+function freeSlots(date){
+  const s=db.settings,d=new Date(date+'T12:00:00').getDay();
+  if(!s.days.includes(d))return[];
+  const busy=actAppts().filter(a=>a.date===date);
+  const res=[];
+  for(let m=tm(s.start);m+s.slot<=tm(s.end);m+=s.slot){
+    const e=m+s.slot;
+    if(m<tm(s.be)&&e>tm(s.bs))continue;
+    if(busy.some(a=>m<tm(a.e)&&e>tm(a.s)))continue;
+    res.push(ft(m));
+  }
+  return res;
+}
+function clientStamps(){
+  const email=sbSession?.user?.email?.toLowerCase()||'';
+  const done=db.appts.filter(a=>a.st==='Concluído'&&(email?((a.email||'').toLowerCase()===email):true));
+  return done.length % db.loyalty.goal;
 }
 
-function authModal(){
-  modal(`<h2>Entrar no Supabase</h2>
-    <p><small>Use a sua conta cadastrada para sincronizar serviços, definições e agendamentos.</small></p>
-    <form data-f="sbLogin">
-      ${fld('E-mail','email','','email','required')}
-      ${fld('Senha','password','','password','required')}
-      <div class="bt"><button class="pri">Entrar</button><button type="button" data-a="cx">Fechar</button></div>
-    </form>`);
-}
-
-function mapRemoteAppt(row){
-  const start=(row.start_time||row.s||'09:00').slice(0,5);
-  const end=(row.end_time||row.e||'10:00').slice(0,5);
-  return {
-    id:row.id||uid(),
-    cid:row.client_id||row.cid||'',
-    name:row.client_name||row.customer_name||row.name||'Cliente',
-    ph:row.client_phone||row.phone||row.ph||'',
-    date:row.appointment_date||row.date||today(),
-    s:start,
-    e:end,
-    sv:row.service_name||row.sv||'Serviço',
-    v:typeof row.price_cents==='number'?row.price_cents/100:(+row.v||0),
-    paid:typeof row.paid_cents==='number'?row.paid_cents/100:(+row.paid||0),
-    pm:row.payment_method||row.pm||'Pix',
-    pdate:row.paid_at?String(row.paid_at).slice(0,10):(row.pdate||''),
-    sinal:!!row.is_deposit||!!row.sinal,
-    st:row.status||row.st||'Agendado',
-    obs:row.notes||row.obs||''
-  };
-}
-
-async function syncSupabase(showToast=true){
+// ---------- Silent Supabase Sync (não atrapalha o usuário se falhar) ----------
+async function trySyncSupabase(){
   const api=window.JessicaSupabase;
-  if(!api){if(showToast)st('⚠ supabase-config.js não carregou',1);return}
+  if(!api)return;
   try{
     const info=await api.getSessionAndProfile();
-    sbSession=info.session;
-    sbProfile=info.profile;
-    sbIsAdmin=info.isAdmin;
-    updateAuthUI();
-    if(!sbSession){
-      if(showToast)st('Offline / sem login');
-      return;
-    }
-    if(showToast)st('Sincronizando...');
-    const [svcs,cfg,appts]=await Promise.all([
+    sbSession=info.session; sbProfile=info.profile;
+    updateHdr();
+    if(!sbSession)return;
+    const [svcs,cfg]=await Promise.all([
       api.fetchActiveServices().catch(()=>null),
-      api.fetchSettings().catch(()=>null),
-      api.fetchMyAppointments().catch(()=>null)
+      api.fetchSettings().catch(()=>null)
     ]);
     if(Array.isArray(svcs)&&svcs.length){
       db.services=svcs.map(x=>({
-        id:x.id||x.legacy_id||uid(),
+        id:x.id||uid(),
         n:x.name||'Serviço',
         p:typeof x.price_cents==='number'?x.price_cents/100:(+x.p||0),
-        d:+x.duration_minutes||+x.d||60
+        d:+x.duration_minutes||+x.d||60,
+        desc:x.description||'Atendimento com hora marcada',
+        active:true
       }));
     }
     if(cfg){
@@ -134,84 +217,380 @@ async function syncSupabase(showToast=true){
         slot:+cfg.slot_minutes||db.settings.slot
       };
     }
-    if(Array.isArray(appts)){
-      db.appts=appts.map(mapRemoteAppt);
-    }
-    await idbPut(JSON.parse(JSON.stringify(db)));
-    st('✓ Sincronizado');
+    await save();
     render();
-  }catch(err){
-    console.error(err);
-    st('⚠ Falha ao sincronizar',1);
-  }
+  }catch(e){/* silencioso */}
 }
 
-function render(){const T=[['ini','🏠','Início'],['ag','📅','Agenda'],['cli','👩','Clientes'],['fin','💰','Financeiro'],['aj','⚙️','Ajustes']];$('#nv').innerHTML=T.map(([k,i,t])=>`<button class="${S.tab===k?'on':''}" data-a="tab" data-t="${k}"><span>${i}</span>${t}</button>`).join('');$('#app').innerHTML={ini,ag,cli,fin,aj}[S.tab]();updateAuthUI()}
-function ini(){const t=today(),now=pad(new Date().getHours())+pad(new Date().getMinutes()),l=act().filter(a=>a.date===t).sort(srt),nx=act().filter(a=>a.date+a.s.replace(':','')>=t+now).sort(srt),cn=db.appts.filter(a=>a.st==='Cancelado'&&a.date===t).length,rec=sum(act().filter(a=>a.pdate===t),'paid'),dev=l.filter(a=>bal(a)>0);
-return`<h2>Olá! Hoje é ${DOW[new Date().getDay()]}, ${br(t)}</h2>${HN(t)?`<p>🎉 ${esc(HN(t))}</p>`:''}<div class="tb"><button class="pri" data-a="new">+ Novo agendamento</button><button data-a="sync">↻ Sincronizar Supabase</button></div><div class="cards"><div class="c"><small>Atendimentos hoje</small><b>${l.length}</b></div><div class="c"><small>Próxima cliente</small><b>${nx[0]?esc(nx[0].name.split(' ')[0]):'—'}</b><small>${nx[0]?(nx[0].date===t?'hoje':br(nx[0].date))+' às '+nx[0].s:''}</small></div><div class="c"><small>Faturado hoje (agendado)</small><b>${R(sum(l,'v'))}</b></div><div class="c"><small>Recebido hoje</small><b>${R(rec)}</b></div><div class="c"><small>Falta receber hoje</small><b>${R(l.reduce((s,a)=>s+bal(a),0))}</b></div><div class="c"><small>Clientes sem pagar (hoje)</small><b>${dev.length}</b></div><div class="c"><small>Cancelados hoje</small><b>${cn}</b></div></div><h3>Agenda de hoje</h3>${l.map(card).join('')||'<p>Nenhum atendimento hoje.</p>'}<h3>Horários livres hoje</h3>${slots(t).map(s=>`<button class="sl" data-a="new" data-d="${t}" data-s="${s}">${s}</button>`).join('')||'<p>Sem horários livres (ou dia de folga).</p>'}<h3>Próximos atendimentos</h3>${nx.slice(0,6).map(card).join('')||'<p>Nada agendado.</p>'}`}
-function mv(n){const d=pd(S.cur);if(!n)return S.cur=today();if(Math.abs(n)===12)d.setFullYear(d.getFullYear()+n/12);else if(S.v==='mes'){d.setDate(1);d.setMonth(d.getMonth()+n)}else d.setDate(d.getDate()+n*(S.v==='sem'?7:1));S.cur=iso(d)}
-function ag(){const c=pd(S.cur),y=c.getFullYear(),m=c.getMonth();let b='';
-if(S.v==='mes'){const f=new Date(y,m,1).getDay(),n=new Date(y,m+1,0).getDate();b='<div class="gr">'+DOW.map(d=>`<i>${d.slice(0,3)}</i>`).join('')+'<u></u>'.repeat(f);for(let d=1;d<=n;d++){const ds=iso(new Date(y,m,d)),l=act().filter(a=>a.date===ds),off=!db.settings.days.includes(new Date(y,m,d).getDay());b+=`<div class="${ds===today()?'t':''} ${off?'o':''} ${HN(ds)?'h':''}" data-a="day" data-d="${ds}"><b>${d}</b> ${l.length?`<br>${l.slice(0,4).map(a=>`<span class="dt" style="background:${SC[a.st]||'#b08968'}"></span>`).join('')}${l.length}`:''}${HN(ds)?`<br>${esc(HN(ds))}`:''}${db.blocks.some(x=>x.d===ds)?'<br>🔒':''}</div>`}b+='</div>'}
-else if(S.v==='sem'){const s=new Date(c);s.setDate(c.getDate()-c.getDay());b='<div class="wk">';for(let i=0;i<7;i++){const d=new Date(s);d.setDate(s.getDate()+i);const ds=iso(d);b+=`<div data-a="day" data-d="${ds}"><b>${DOW[i].slice(0,3)} ${pad(d.getDate())}/${pad(d.getMonth()+1)}</b>${HN(ds)?`<br>🎉 ${esc(HN(ds))}`:''}${act().filter(a=>a.date===ds).sort(srt).map(a=>`<div style="border-left:4px solid ${SC[a.st]||'#b08968'};padding-left:4px;margin:4px 0">${a.s} ${esc(a.name)}</div>`).join('')}</div>`}b+='</div>'}
-else{const l=act().filter(a=>a.date===S.cur).sort(srt),bl=db.blocks.filter(x=>x.d===S.cur);b=`<h3>${DOW[c.getDay()]}, ${br(S.cur)} ${HN(S.cur)?'🎉 '+esc(HN(S.cur)):''}</h3>${!db.settings.days.includes(c.getDay())?'<p>Dia de folga.</p>':''}${bl.map(x=>`<p>🔒 Bloqueado ${x.s?x.s+'–'+x.e:'o dia todo'} ${esc(x.m)}</p>`).join('')}<button class="pri" data-a="new" data-d="${S.cur}">+ Novo agendamento</button>${l.map(card).join('')||'<p>Sem atendimentos.</p>'}<h3>Horários livres (${db.settings.slot} min) — toque para agendar / encaixe</h3>${slots(S.cur).map(s=>`<button class="sl" data-a="new" data-d="${S.cur}" data-s="${s}">${s}</button>`).join('')||'<p>Nenhum horário livre.</p>'}<p>Ocupação: ${(()=>{const tot=tm(db.settings.end)-tm(db.settings.start)-(tm(db.settings.be)-tm(db.settings.bs));return tot>0?Math.min(100,Math.round(sum(l.map(a=>({x:tm(a.e)-tm(a.s)})),'x')/tot*100)):0})()}%</p>`}
-return`<div class="tb"><button data-a="nav" data-n="-12">«</button><button data-a="nav" data-n="-1">‹</button><b>${S.v==='mes'?MES[m]+' '+y:br(S.cur)}</b><button data-a="nav" data-n="1">›</button><button data-a="nav" data-n="12">»</button><button class="pri" data-a="nav" data-n="0" style="padding:8px 14px;font-size:14px">Hoje</button><input type="date" value="${S.cur}" data-a="jump" style="width:auto"></div><div class="tb">${[['mes','Mês'],['sem','Semana'],['dia','Dia']].map(([k,t])=>`<button class="${S.v===k?'pri':''}" data-a="view" data-v="${k}">${t}</button>`).join('')}</div>${b}`}
-function form(a){const sv=db.services,x=a.id?a:{...a};modal(`<h2>${a.id?'Editar':'Novo'} agendamento</h2><form data-f="ap"><input type="hidden" name="id" value="${a.id||''}"><datalist id="dl">${db.clients.map(c=>`<option value="${esc(c.name)}">`).join('')}</datalist><label>Cliente *</label><input name="name" list="dl" value="${esc(x.name||'')}" required>${fld('Telefone / WhatsApp','ph',x.ph,'tel')}<div class="g2">${fld('Data *','date',x.date,'date','required')}${sel('Serviço','sv',[...sv.map(s=>s.n),'Outro'],x.sv||sv[0]?.n)}${fld('Início *','s',x.s,'time','required')}${fld('Término *','e',x.e,'time','required')}${fld('Valor (R$)','v',x.v,'number','step="0.01" min="0"')}${sel('Status','st',STS,x.st||'Agendado')}${fld('Valor pago (R$)','paid',x.paid||0,'number','step="0.01" min="0"')}${sel('Forma de pagamento','pm',PMS,x.pm)}${fld('Data do pagamento','pdate',x.pdate,'date')}</div><label><input type="checkbox" name="sinal" ${x.sinal?'checked':''} style="width:auto"> O valor pago é um sinal (reserva do horário)</label><label>Observações</label><textarea name="obs">${esc(x.obs||'')}</textarea><p id="pv"></p><div class="bt"><button class="pri">Salvar</button><button type="button" data-a="cx">Fechar</button>${a.id?`<button type="button" class="dg" data-a="del" data-id="${a.id}">Excluir</button>`:''}</div></form>`)}
-function cli(){const q=S.q.toLowerCase(),L=db.clients.filter(c=>!q||c.name.toLowerCase().includes(q)||dg(c.ph).includes(dg(q)||'#')).map(c=>{const h=db.appts.filter(a=>a.cid===c.id&&a.st!=='Cancelado');return{c,n:h.length,p:h.reduce((s,a)=>s+bal(a),0),u:h.map(a=>a.date).sort().pop()||''}}).filter(o=>!S.cf||o.p>0).sort((a,b)=>b.n-a.n);
-return`<h2>Clientes</h2><div class="tb"><button class="pri" data-a="cnew">+ Nova cliente</button><button class="${S.cf?'pri':''}" data-a="cpend">Só com pendências</button></div><input placeholder="🔎 Buscar por nome ou telefone" value="${esc(S.q)}" data-a="busca"><p>${L.length} cliente(s) — ordenadas por mais visitas</p>${L.map(o=>`<div class="ap" style="border-left-color:var(--rose)" data-a="cfic" data-id="${o.c.id}"><b>${esc(o.c.name)}</b><small>${esc(o.c.ph)} · ${o.n} atendimento(s) · última visita ${br(o.u)||'—'}</small>${o.p?`<span class="bd p0">Pendente ${R(o.p)}</span>`:''}</div>`).join('')}`}
-function ficha(id){const c=db.clients.find(x=>x.id===id),h=db.appts.filter(a=>a.cid===id).sort(srt).reverse(),v=h.filter(a=>a.st!=='Cancelado');modal(`<h2>${esc(c.name)}</h2><p>${esc(c.ph)} · cadastrada em ${br(c.reg)}</p><p><b>Preferências:</b> ${esc(c.pref)||'—'}<br><b>Observações:</b> ${esc(c.obs)||'—'}</p><div class="cards"><div class="c"><small>Visitas</small><b>${v.length}</b></div><div class="c"><small>Pago</small><b>${R(sum(v,'paid'))}</b></div><div class="c"><small>Pendente</small><b>${R(v.reduce((s,a)=>s+bal(a),0))}</b></div></div><div class="bt"><button data-a="czap" data-id="${id}">WhatsApp</button><button data-a="ccopy" data-id="${id}">Copiar telefone</button><button data-a="cedit" data-id="${id}">Editar</button><button class="dg" data-a="cdel" data-id="${id}">Excluir</button><button data-a="cx">Fechar</button></div><h3>Histórico</h3>${h.map(a=>`<div class="row"><span>${br(a.date)} ${a.s} · ${esc(a.sv)} <span class="bd" style="background:${SC[a.st]||'#b08968'}">${esc(a.st)}</span></span><span>${R(a.paid)} / ${R(a.v)}</span></div>`).join('')||'<p>Sem atendimentos.</p>'}`)}
-function cform(c){modal(`<h2>${c.id?'Editar':'Nova'} cliente</h2><form data-f="cl"><input type="hidden" name="id" value="${c.id||''}">${fld('Nome *','name',c.name,'text','required')}${fld('Telefone / WhatsApp','ph',c.ph,'tel')}${fld('Preferências (cores, formato...)','pref',c.pref)}<label>Observações importantes</label><textarea name="obs">${esc(c.obs||'')}</textarea><div class="bt"><button class="pri">Salvar</button><button type="button" data-a="cx">Fechar</button></div></form>`)}
-const rcv=(a,b)=>sum(act().filter(x=>x.paid>0&&x.pdate>=a&&x.pdate<=b),'paid');
-const bars=m=>{const e=Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,6),mx=e[0]?.[1]||1;return e.map(([k,v])=>`<div class="row" style="display:block">${esc(k)} — <b>${typeof v==='number'&&v%1?R(v):v}</b><div class="bar" style="width:${Math.max(3,v/mx*100)}%"></div></div>`).join('')||'<p>Sem dados.</p>'};
-function fin(){const n=new Date(),t=today(),a=S.a||iso(new Date(n.getFullYear(),n.getMonth(),1)),b=S.b||iso(new Date(n.getFullYear(),n.getMonth()+1,0)),ws=new Date(n);ws.setDate(n.getDate()-n.getDay());const we=new Date(ws);we.setDate(ws.getDate()+6),ap=act().filter(x=>x.date>=a&&x.date<=b),rc=act().filter(x=>x.paid>0&&x.pdate>=a&&x.pdate<=b),G=(l,f)=>l.reduce((m,x)=>(m[f(x)]=(m[f(x)]||0)+1,m),{}),M={},C={};rc.forEach(x=>{M[x.pm||'Outra']=(M[x.pm||'Outra']||0)+x.paid;C[x.name]=(C[x.name]||0)+x.paid});
-return`<h2>Financeiro</h2><div class="cards"><div class="c"><small>Recebido hoje</small><b>${R(rcv(t,t))}</b></div><div class="c"><small>Recebido na semana</small><b>${R(rcv(iso(ws),iso(we)))}</b></div><div class="c"><small>Recebido no mês</small><b>${R(rcv(t.slice(0,8)+'01',t.slice(0,8)+'31'))}</b></div><div class="c"><small>Recebido no ano</small><b>${R(rcv(t.slice(0,4)+'-01-01',t.slice(0,4)+'-12-31'))}</b></div></div><h3>Período</h3><div class="g2">${fld('De','a',a,'date')}${fld('Até','b',b,'date')}</div><div class="tb"><button data-a="fper">Aplicar</button><button data-a="csv">Exportar agenda (CSV)</button></div><div class="cards"><div class="c"><small>Valor agendado</small><b>${R(sum(ap,'v'))}</b></div><div class="c"><small>Efetivamente recebido</small><b>${R(sum(rc,'paid'))}</b></div><div class="c"><small>Pendente</small><b>${R(ap.reduce((s,x)=>s+bal(x),0))}</b></div><div class="c"><small>Serviços concluídos</small><b>${ap.filter(x=>x.st==='Concluído').length}</b></div></div><h3>Serviços mais realizados</h3>${bars(G(ap.filter(x=>x.st!=='Cliente não compareceu'),x=>x.sv))}<h3>Formas de pagamento</h3>${bars(M)}<h3>Clientes que mais gastam</h3>${bars(C)}<h3>Quem está devendo</h3>${act().filter(x=>bal(x)>0&&x.st!=='Agendado'||bal(x)>0&&x.date<t).sort(srt).map(x=>`<div class="row"><span>${esc(x.name)} · ${br(x.date)}</span><b>${R(bal(x))}</b></div>`).join('')||'<p>Ninguém devendo 🎉</p>'}<h3>Histórico de pagamentos</h3>${rc.sort((x,y)=>y.pdate.localeCompare(x.pdate)).map(x=>`<div class="row"><span>${br(x.pdate)} · ${esc(x.name)} · ${esc(x.pm)}</span><b>${R(x.paid)}</b></div>`).join('')||'<p>Nenhum.</p>'}<h3>Cancelamentos</h3>${db.appts.filter(x=>x.st==='Cancelado').sort(srt).reverse().map(x=>`<div class="row"><span>${br(x.date)} ${x.s} · ${esc(x.name)} · ${esc(x.sv)}</span><b>${R(x.v)}</b></div>`).join('')||'<p>Nenhum.</p>'}`}
-function aj(){const s=db.settings;return`<h2>Ajustes</h2><p><small>Conta Supabase: ${sbSession?esc(sbSession.user.email)+' ('+(sbIsAdmin?'admin':'cliente')+')':'não autenticado'}</small></p><div class="tb"><button data-a="sync">↻ Sincronizar Supabase</button><button data-a="${sbSession?'sbLogout':'authModal'}">${sbSession?'Sair do Supabase':'Entrar no Supabase'}</button></div><h3>Dias e horários de atendimento</h3><div class="tb">${DOW.map((d,i)=>`<label style="margin:0"><input type="checkbox" style="width:auto" data-a="wd" data-i="${i}" ${s.days.includes(i)?'checked':''}> ${d.slice(0,3)}</label>`).join(' ')}</div><div class="g2"><div><label>Início</label><input type="time" value="${s.start}" data-a="cfg" data-k="start"></div><div><label>Encerramento</label><input type="time" value="${s.end}" data-a="cfg" data-k="end"></div><div><label>Intervalo (almoço) início</label><input type="time" value="${s.bs}" data-a="cfg" data-k="bs"></div><div><label>Intervalo fim</label><input type="time" value="${s.be}" data-a="cfg" data-k="be"></div><div><label>Tamanho do horário livre (min)</label><input type="number" min="10" step="5" value="${s.slot}" data-a="cfg" data-k="slot"></div></div><h3>Serviços</h3><button class="pri" data-a="svnew">+ Novo serviço</button>${db.services.map(v=>`<div class="row"><span>${esc(v.n)} · ${R(v.p)} · ${v.d} min</span><span><button data-a="svedit" data-id="${v.id}">Editar</button> <button class="dg" data-a="svdel" data-id="${v.id}">Excluir</button></span></div>`).join('')}<h3>Feriados, folgas e aniversários próprios</h3><form data-f="hol" class="g2">${fld('Data','d','','date','required')}${fld('Nome','n','','text','required')}<button>Adicionar</button></form>${db.holidays.map(h=>`<div class="row"><span>${br(h.d)} · ${esc(h.n)}</span><button class="dg" data-a="hdel" data-id="${h.id}">Excluir</button></div>`).join('')}<p><small>Feriados nacionais já vêm no calendário, de qualquer ano.</small></p><h3>Bloquear dia ou horário</h3><form data-f="blk" class="g2">${fld('Data','d','','date','required')}${fld('Motivo','m')}${fld('Das (vazio = dia todo)','s','','time')}${fld('Até','e','','time')}<button>Bloquear</button></form>${db.blocks.map(h=>`<div class="row"><span>${br(h.d)} ${h.s?h.s+'–'+h.e:'dia todo'} · ${esc(h.m)}</span><button class="dg" data-a="bdel" data-id="${h.id}">Remover</button></div>`).join('')}<h3>Backup dos dados</h3><p><b>Cache local neste aparelho/navegador.</b> Com login no Supabase, os dados principais são sincronizados na nuvem; faça backup semanal por segurança.</p><div class="bt"><button class="pri" data-a="exp">⬇ Baixar backup (JSON)</button><button data-a="csv">Exportar agenda (CSV)</button><button data-a="imp">⬆ Restaurar backup</button></div><input type="file" id="fi" accept=".json" hidden><p><small>Sem senha de acesso nesta versão: quem abrir o aparelho vê os dados.</small></p>`}
-const dl=(n,t,m)=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:m}));a.download=n;a.click()};
-const wa=p=>{const d=dg(p);if(d.length<10)return alert('Telefone inválido ou não cadastrado.');open('https://wa.me/'+(d.length<=11?'55'+d:d))};
-const A={tab:(i,d)=>{S.tab=d.t;render()},nav:(i,d)=>{mv(+d.n);render()},view:(i,d)=>{S.v=d.v;render()},day:(i,d)=>{S.cur=d.d;S.v='dia';render()},cx:()=>$('#m').innerHTML='',
-authModal,
-sync:()=>syncSupabase(true),
-sbLogout:async()=>{try{await window.JessicaSupabase?.signOut?.()}catch(e){console.error(e)}sbSession=null;sbProfile=null;sbIsAdmin=false;st('Sessão encerrada');render()},
-new:(i,d)=>form({date:d.d||S.cur,s:d.s||'',e:d.s?ft(tm(d.s)+(db.services[0]?.d||60)):'',v:db.services[0]?.p||0,sv:db.services[0]?.n}),edit:id=>form(db.appts.find(a=>a.id===id)),
-conf:id=>up(id,{st:'Confirmado'}),done:id=>up(id,{st:'Concluído'}),paid:id=>{const a=db.appts.find(x=>x.id===id);up(id,{paid:a.v,pdate:a.pdate||today(),pm:a.pm||'Pix'})},
-cancel:id=>confirm('Cancelar este atendimento? Ele continuará consultável no histórico de cancelamentos.')&&up(id,{st:'Cancelado'}),del:id=>{if(confirm('Excluir DEFINITIVAMENTE este agendamento?')){db.appts=db.appts.filter(a=>a.id!==id);save();A.cx();render()}},
-zap:id=>wa(db.appts.find(a=>a.id===id).ph),czap:id=>wa(db.clients.find(c=>c.id===id).ph),ccopy:id=>navigator.clipboard?.writeText(db.clients.find(c=>c.id===id).ph).then(()=>alert('Telefone copiado!')),
-cnew:()=>cform({}),cedit:id=>cform(db.clients.find(c=>c.id===id)),cfic:id=>ficha(id),cpend:()=>{S.cf=!S.cf;render()},
-cdel:id=>{const c=db.clients.find(x=>x.id===id);if(confirm(`Excluir ${c.name}? Os atendimentos antigos continuam na agenda.`)){db.clients=db.clients.filter(x=>x.id!==id);save();A.cx();render()}},
-svnew:()=>sform({}),svedit:id=>sform(db.services.find(s=>s.id===id)),svdel:id=>{if(confirm('Excluir este serviço? Agendamentos antigos não mudam.')){db.services=db.services.filter(s=>s.id!==id);save();render()}},
-hdel:id=>{db.holidays=db.holidays.filter(h=>h.id!==id);save();render()},bdel:id=>{db.blocks=db.blocks.filter(h=>h.id!==id);save();render()},
-fper:()=>{S.a=$('[name=a]').value;S.b=$('[name=b]').value;render()},
-exp:()=>dl(`JESSICA-NAILS-DESIGN-PLANILHA-backup-${today()}.json`,JSON.stringify({app:'JESSICA NAILS DESIGN PLANILHA',v:1,db}),'application/json'),
-csv:()=>dl(`JESSICA-NAILS-DESIGN-PLANILHA-agenda-${today()}.csv`,'\ufeffData;Início;Fim;Cliente;Telefone;Serviço;Status;Valor;Pago;Restante;Forma;Data pgto\n'+db.appts.sort(srt).map(a=>[br(a.date),a.s,a.e,a.name,a.ph,a.sv,a.st,a.v,a.paid,bal(a),a.pm,br(a.pdate)].map(x=>`"${String(x??'').replace(/"/g,'""')}"`).join(';')).join('\n'),'text/csv'),
-imp:()=>$('#fi').click()};
-function up(id,p){Object.assign(db.appts.find(a=>a.id===id),p);save();render()}
-function sform(v){modal(`<h2>${v.id?'Editar':'Novo'} serviço</h2><form data-f="sv"><input type="hidden" name="id" value="${v.id||''}">${fld('Nome','n',v.n,'text','required')}${fld('Preço padrão (R$)','p',v.p,'number','step="0.01" min="0" required')}${fld('Duração padrão (min)','d',v.d,'number','min="5" step="5" required')}<div class="bt"><button class="pri">Salvar</button><button type="button" data-a="cx">Fechar</button></div></form>`)}
-document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t||t.matches('input:not([type=checkbox]),textarea'))return;const{a,id}=t.dataset;if(a==='wd'){const i=+t.dataset.i,s=db.settings;s.days=t.checked?[...new Set([...s.days,i])]:s.days.filter(x=>x!==i);save();return}A[a]?.(id,t.dataset)});
-document.addEventListener('change',e=>{const t=e.target,d=t.dataset;if(d.a==='jump'&&t.value){S.cur=t.value;render()}if(d.a==='cfg'){db.settings[d.k]=d.k==='slot'?Math.max(10,+t.value||30):t.value;save()}if(d.a==='fi'||t.id==='fi'){const f=t.files[0];if(!f)return;f.text().then(x=>{try{const j=JSON.parse(x).db;if(!j||!Array.isArray(j.appts)||!Array.isArray(j.clients))throw 0;if(confirm('ATENÇÃO: isso SUBSTITUI todos os dados atuais pelo backup. Continuar?')){db={...def(),...j};save();render()}}catch{alert('Arquivo de backup inválido.')}t.value=''})}
-if(t.name==='sv'&&t.form?.dataset.f==='ap'){const s=db.services.find(x=>x.n===t.value),F=t.form;if(s){F.v.value=s.p;if(F.s.value)F.e.value=ft(tm(F.s.value)+s.d)}}
-if(t.name==='s'&&t.form?.dataset.f==='ap'){const s=db.services.find(x=>x.n===t.form.sv.value);if(s&&t.value)t.form.e.value=ft(tm(t.value)+s.d)}
-if(t.name==='name'&&t.form?.dataset.f==='ap'){const c=db.clients.find(x=>x.name.toLowerCase()===t.value.toLowerCase());if(c&&!t.form.ph.value)t.form.ph.value=c.ph}});
-document.addEventListener('input',e=>{if(e.target.dataset.a==='busca'){S.q=e.target.value;const p=e.target.selectionStart;render();const i=$('[data-a=busca]');i.focus();i.setSelectionRange(p,p)}});
-document.addEventListener('submit',async e=>{e.preventDefault();const F=e.target,f=Object.fromEntries(new FormData(F)),k=F.dataset.f;
-if(k==='sbLogin'){
-  try{
-    st('Entrando...');
-    await window.JessicaSupabase.signInWithEmail(f.email.trim(),f.password);
-    A.cx();
-    await syncSupabase(true);
-  }catch(err){
-    alert('Falha no login: '+(err?.message||err));
-    st('⚠ Erro de login',1);
-  }
-  return;
+function updateHdr(){
+  const b=$('#hdrAuth');
+  const sub=$('#subTitle');
+  if(S.mode==='admin'){sub.textContent='Painel da Jessica';b.textContent='Ver site';b.dataset.a='exitAdmin';return}
+  sub.textContent='Estúdio de Unhas';
+  if(sbSession){b.textContent=(sbProfile?.full_name||sbSession.user.email).split(' ')[0];b.dataset.a='accountModal'}
+  else{b.textContent='Entrar';b.dataset.a='authModal'}
 }
-if(k==='ap'){const old=db.appts.find(a=>a.id===f.id),o={name:f.name.trim(),ph:f.ph.trim(),date:f.date,s:f.s,e:f.e,sv:f.sv,v:+f.v||0,st:f.st,obs:f.obs,paid:+f.paid||0,pm:f.pm,pdate:f.pdate,sinal:!!f.sinal};if(o.paid>0&&!o.pdate)o.pdate=today();const{er,w}=check(o,f.id);if(er.length)return alert('Corrija:\n• '+er.join('\n• '));if(w.length&&!confirm('Atenção:\n• '+w.join('\n• ')+'\n\nDeseja continuar mesmo assim?'))return;if(o.st==='Cancelado'&&old?.st!=='Cancelado'&&!confirm('Confirma o cancelamento?'))return;
-let c=db.clients.find(c=>(o.ph&&dg(c.ph)===dg(o.ph))||c.name.toLowerCase()===o.name.toLowerCase());if(!c){c={id:uid(),name:o.name,ph:o.ph,reg:today(),obs:'',pref:''};db.clients.push(c)}else if(!c.ph&&o.ph)c.ph=o.ph;o.cid=c.id;if(old)Object.assign(old,o);else db.appts.push({id:uid(),...o})}
-if(k==='cl'){const ph=dg(f.ph);if(ph&&db.clients.some(c=>c.id!==f.id&&dg(c.ph)===ph)&&!confirm('Já existe uma cliente com este telefone. Cadastrar mesmo assim?'))return;if(f.id)Object.assign(db.clients.find(c=>c.id===f.id),{name:f.name,ph:f.ph,pref:f.pref,obs:f.obs});else db.clients.push({id:uid(),name:f.name,ph:f.ph,pref:f.pref,obs:f.obs,reg:today()})}
-if(k==='sv'){const o={n:f.n,p:+f.p,d:+f.d};if(o.p<0)return alert('Preço negativo não é permitido.');if(f.id)Object.assign(db.services.find(s=>s.id===f.id),o);else db.services.push({id:uid(),...o})}
-if(k==='hol')db.holidays.push({id:uid(),d:f.d,n:f.n});
-if(k==='blk'){if((f.s&&!f.e)||(f.s&&tm(f.e)<=tm(f.s)))return alert('Horário final inválido.');db.blocks.push({id:uid(),d:f.d,m:f.m,s:f.s,e:f.e})}
-save();A.cx();render()});
-(async()=>{try{idb=await idbOpen();db={...def(),...(await idbGet()||{})};navigator.storage?.persist?.();if(!await idbGet())await idbPut(db);st('✓ Salvo local')}catch(e){db=def();st('⚠ Armazenamento indisponível neste navegador',1)}render();
-setTimeout(()=>syncSupabase(false),250);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})})();
-</script></body></html>
+
+// ---------- Views ----------
+function render(){
+  updateHdr();
+  const app=$('#app'),nv=$('#nv'),cb=$('#cartBar');
+  if(S.mode==='admin'){
+    cb.innerHTML='';
+    nv.innerHTML=[
+      ['ag','📅','Agenda'],['cli','👩','Clientes'],['mkt','🎟️','Cupons'],['svc','💅','Serviços'],['fin','💰','Financeiro']
+    ].map(([k,i,t])=>`<button class="${S.aTab===k?'on':''}" data-a="aTab" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
+    app.innerHTML={ag:adminAg,cli:adminCli,mkt:adminMkt,svc:adminSvc,fin:adminFin}[S.aTab]();
+    return;
+  }
+  nv.innerHTML=[
+    ['cat','💅','Serviços'],['cart','🛍️','Carrinho'+(cart.length?` (${cart.length})`:'')],['fid','✨','Fidelidade'],['me','📋','Meus horários']
+  ].map(([k,i,t])=>`<button class="${S.tab===k?'on':''}" data-a="go" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
+  app.innerHTML={cat:viewCat,cart:viewCart,fid:viewFid,me:viewMe}[S.tab]();
+
+  if(cart.length&&S.tab==='cat'){
+    const {total,dur}=cartTotals();
+    cb.innerHTML=`<div class="cart-bar" data-a="go" data-t="cart"><div><b>${cart.length} ${cart.length>1?'serviços':'serviço'} · ${R(total)}</b><small>Duração estimada: ${dur} min</small></div><span class="pill-btn pri">Finalizar →</span></div>`;
+  }else cb.innerHTML='';
+}
+
+function viewCat(){
+  const list=db.services.filter(s=>s.active!==false);
+  return `
+  <div class="hero">
+    <h1>Suas unhas impecáveis, no seu tempo.</h1>
+    <p>Escolha um ou mais serviços, aplique seu cupom e reserve o melhor horário em poucos segundos.</p>
+    <div class="actions">
+      <button class="pill-btn pri" data-a="go" data-t="fid">✨ Ver cartão fidelidade</button>
+      <button class="pill-btn" data-a="go" data-t="me">Meus horários</button>
+    </div>
+  </div>
+  <h2>Nossos serviços</h2>
+  <p>Toque para adicionar ao carrinho.</p>
+  <div class="grid" style="margin-top:12px">
+    ${list.map(s=>{
+      const added=cart.some(c=>c.id===s.id);
+      return `<div class="svc-card ${added?'in-cart':''}">
+        <div class="svc-top">
+          <div><div class="svc-name">${esc(s.n)}</div><div class="svc-meta">${esc(s.desc||'Atendimento personalizado')} · ${s.d} min</div></div>
+          <div class="svc-price">${R(s.p)}</div>
+        </div>
+        <button class="btn ${added?'soft':'pri'} sm full" data-a="toggleCart" data-id="${s.id}">${added?'✓ No carrinho (remover)':'+ Adicionar'}</button>
+      </div>`;
+    }).join('')}
+  </div>
+  <div class="footer-admin">Jessica Nails Design · <button data-a="openAdmin">🔒 Área da Jessica</button></div>`;
+}
+
+function viewCart(){
+  if(!cart.length){
+    return `<h2>Seu carrinho está vazio</h2><p>Escolha um serviço no catálogo para começar seu agendamento.</p><button class="btn pri" style="margin-top:10px" data-a="go" data-t="cat">Ver serviços</button>`;
+  }
+  const {sub,dur,disc,total}=cartTotals();
+  const sl=freeSlots(S.cur);
+  return `
+  <h2>Finalizar agendamento</h2>
+  <div class="card">
+    <h3 style="margin-top:0">Serviços escolhidos</h3>
+    ${cart.map(s=>`<div class="row"><div><b>${esc(s.n)}</b><br><small style="color:var(--muted)">${s.d} min</small></div><div style="text-align:right"><b>${R(s.p)}</b><br><button class="btn sm dg" style="margin-top:4px" data-a="toggleCart" data-id="${s.id}">Remover</button></div></div>`).join('')}
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">Cupom de desconto</h3>
+    <div class="tb" style="flex-wrap:nowrap">
+      <input id="cupInput" placeholder="Ex: BEMVINDA10" value="${esc(appliedCoupon?.code||'')}">
+      <button class="btn soft" data-a="applyCoupon">Aplicar</button>
+    </div>
+    ${appliedCoupon?`<p style="color:var(--ok);font-weight:600">✓ Cupom ${esc(appliedCoupon.code)} aplicado (-${R(disc)})</p>`:`<small style="color:var(--muted)">Dica: experimente <b>BEMVINDA10</b></small>`}
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">Escolha a data e o horário</h3>
+    <label>Data</label>
+    <input type="date" value="${S.cur}" min="${today()}" data-a="pickDate">
+    <label>Horários livres (${dur} min estimados)</label>
+    <div class="slots">
+      ${sl.map(h=>`<button class="slot ${S.selSlot===h?'on':''}" data-a="pickSlot" data-h="${h}">${h}</button>`).join('')||'<p>Sem horários disponíveis nesta data. Escolha outro dia.</p>'}
+    </div>
+    <div class="g2">
+      <div><label>Seu nome *</label><input id="cName" value="${esc(S.aName||sbProfile?.full_name||'')}" placeholder="Como prefere ser chamada"></div>
+      <div><label>Seu WhatsApp *</label><input id="cPhone" type="tel" value="${esc(S.aPhone||'')}" placeholder="(35) 99999-9999"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row"><span>Subtotal</span><b>${R(sub)}</b></div>
+    ${disc?`<div class="row" style="color:var(--ok)"><span>Desconto (${esc(appliedCoupon.code)})</span><b>-${R(disc)}</b></div>`:''}
+    <div class="row" style="font-size:18px"><b>Total</b><b>${R(total)}</b></div>
+    <button class="btn pri full" style="margin-top:12px" data-a="confirmOrder">Confirmar agendamento</button>
+  </div>`;
+}
+
+function viewFid(){
+  const goal=db.loyalty.goal,count=clientStamps();
+  return `
+  <h2>Cartão Fidelidade</h2>
+  <p>A cada atendimento concluído, você ganha 1 selo. Completando ${goal}, ganha: <b>${esc(db.loyalty.reward)}</b>.</p>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <b>Seus selos</b><span class="badge rose">${count} / ${goal}</span>
+    </div>
+    <div class="stamps">
+      ${Array.from({length:goal}).map((_,i)=>`<div class="stamp ${i<count?'on':''}">${i<count?'★':'·'}</div>`).join('')}
+    </div>
+    <small style="color:var(--muted)">${count>=goal?'🎉 Parabéns! Você desbloqueou sua recompensa!':`Faltam ${goal-count} atendimento(s) para o seu prêmio.`}</small>
+  </div>
+  <h3>Cupons disponíveis</h3>
+  ${db.coupons.filter(c=>c.active).map(c=>`<div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+    <div><span class="badge rose">${esc(c.code)}</span><div style="margin-top:4px;font-weight:600">${esc(c.desc||(c.type==='pct'?c.value+'% OFF':R(c.value)+' OFF'))}</div></div>
+    <button class="btn sm soft" data-a="useCoupon" data-code="${esc(c.code)}">Usar</button>
+  </div>`).join('')||'<p>Nenhum cupom ativo no momento.</p>'}`;
+}
+
+function viewMe(){
+  const list=db.appts.slice().sort((a,b)=>(b.date+b.s).localeCompare(a.date+a.s));
+  return `
+  <h2>Meus horários</h2>
+  ${!sbSession?`<div class="card"><p>Quer salvar seus horários na sua conta? Entre ou crie uma conta rápida.</p><button class="btn soft sm" data-a="authModal">Entrar / Cadastrar</button></div>`:''}
+  ${list.map(a=>`<div class="ap" style="border-left-color:${SC[a.st]||'#b08968'}">
+    <div style="display:flex;justify-content:space-between"><b>${br(a.date)} às ${a.s}</b><span class="badge">${esc(a.st)}</span></div>
+    <small>${esc(a.sv)} · <b>${R(a.v)}</b>${a.coupon?` (cupom ${esc(a.coupon)})`:''}</small>
+  </div>`).join('')||'<div class="card"><p>Você ainda não tem agendamentos por aqui.</p><button class="btn pri sm" data-a="go" data-t="cat">Agendar agora</button></div>'}`;
+}
+
+// ---------- Admin Views (Discretas) ----------
+function adminAg(){
+  const list=db.appts.filter(a=>!S.aDate||a.date===S.aDate).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s));
+  return `<h2>Agenda</h2>
+  <div class="tb">
+    <input type="date" value="${S.aDate}" data-a="aPickDate" style="width:auto">
+    <button class="btn sm" data-a="aAllDates">Ver todos</button>
+    <button class="btn sm pri" data-a="aNewAppt">+ Novo</button>
+  </div>
+  ${list.map(a=>`<div class="ap" style="border-left-color:${SC[a.st]||'#b08968'}">
+    <b>${br(a.date)} · ${a.s}–${a.e} — ${esc(a.name)}</b>
+    <small>${esc(a.sv)} · ${R(a.v)} ${a.ph?'· '+esc(a.ph):''}</small>
+    <div class="tb" style="margin-top:6px">
+      <span class="badge">${esc(a.st)}</span>
+      <button class="btn sm" data-a="setSt" data-id="${a.id}" data-st="Confirmado">Confirmar</button>
+      <button class="btn sm ok" data-a="setSt" data-id="${a.id}" data-st="Concluído">Concluir (+selo)</button>
+      <button class="btn sm dg" data-a="setSt" data-id="${a.id}" data-st="Cancelado">Cancelar</button>
+    </div>
+  </div>`).join('')||'<p>Nenhum agendamento para mostrar.</p>'}`;
+}
+
+function adminCli(){
+  const map={};
+  db.appts.forEach(a=>{
+    const k=a.name.toLowerCase();
+    if(!map[k])map[k]={name:a.name,ph:a.ph||'',n:0,total:0,done:0};
+    if(a.st!=='Cancelado'){map[k].n++;map[k].total+=+a.v||0;if(a.st==='Concluído')map[k].done++}
+  });
+  const list=Object.values(map).sort((a,b)=>b.n-a.n);
+  return `<h2>Clientes</h2>
+  ${list.map(c=>`<div class="card"><div style="display:flex;justify-content:space-between"><b>${esc(c.name)}</b><span class="badge rose">${c.done%db.loyalty.goal}/${db.loyalty.goal} selos</span></div><small style="color:var(--muted)">${esc(c.ph||'Sem telefone')} · ${c.n} visita(s) · Total ${R(c.total)}</small></div>`).join('')||'<p>As clientes aparecem aqui automaticamente ao agendarem.</p>'}`;
+}
+
+function adminMkt(){
+  return `<h2>Cupons & Fidelidade</h2>
+  <div class="card">
+    <h3 style="margin-top:0">Meta do Cartão Fidelidade</h3>
+    <form data-f="loyForm" class="g2">
+      <div><label>Selos para ganhar</label><input type="number" name="goal" min="2" max="20" value="${db.loyalty.goal}"></div>
+      <div><label>Prêmio</label><input name="reward" value="${esc(db.loyalty.reward)}"></div>
+      <button class="btn pri sm">Salvar fidelidade</button>
+    </form>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">Novo Cupom</h3>
+    <form data-f="cupForm" class="g2">
+      <div><label>Código</label><input name="code" placeholder="EX: VERAO15" required></div>
+      <div><label>Tipo</label><select name="type"><option value="pct">Porcentagem (%)</option><option value="fix">Valor fixo (R$)</option></select></div>
+      <div><label>Valor</label><input name="value" type="number" min="1" step="0.5" required></div>
+      <div><label>Descrição</label><input name="desc" placeholder="Ex: 15% OFF no combo"></div>
+      <button class="btn pri sm">Criar cupom</button>
+    </form>
+  </div>
+  ${db.coupons.map(c=>`<div class="card" style="display:flex;justify-content:space-between;align-items:center">
+    <div><span class="badge rose">${esc(c.code)}</span> <b>${c.type==='pct'?c.value+'%':R(c.value)}</b><br><small style="color:var(--muted)">${esc(c.desc||'')}</small></div>
+    <button class="btn sm dg" data-a="delCoupon" data-id="${c.id}">Excluir</button>
+  </div>`).join('')}`;
+}
+
+function adminSvc(){
+  return `<h2>Serviços</h2>
+  <div class="card">
+    <form data-f="svcForm" class="g2">
+      <div><label>Nome</label><input name="n" required></div>
+      <div><label>Preço (R$)</label><input name="p" type="number" step="0.01" required></div>
+      <div><label>Duração (min)</label><input name="d" type="number" step="5" value="60" required></div>
+      <div><label>Descrição curta</label><input name="desc"></div>
+      <button class="btn pri sm">+ Adicionar serviço</button>
+    </form>
+  </div>
+  ${db.services.map(s=>`<div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+    <div><b>${esc(s.n)}</b><br><small style="color:var(--muted)">${R(s.p)} · ${s.d} min</small></div>
+    <button class="btn sm dg" data-a="delSvc" data-id="${s.id}">Excluir</button>
+  </div>`).join('')}`;
+}
+
+function adminFin(){
+  const ok=db.appts.filter(a=>a.st!=='Cancelado');
+  const done=ok.filter(a=>a.st==='Concluído');
+  const sum=l=>l.reduce((s,x)=>s+(+x.v||0),0);
+  return `<h2>Financeiro</h2>
+  <div class="cards-stat">
+    <div class="stat"><small>Total agendado</small><b>${R(sum(ok))}</b></div>
+    <div class="stat"><small>Concluído</small><b>${R(sum(done))}</b></div>
+    <div class="stat"><small>Atendimentos</small><b>${ok.length}</b></div>
+  </div>
+  <div class="card">
+    <p>Se quiser, baixe uma cópia de segurança de todos os dados:</p>
+    <button class="btn soft sm" data-a="exportJson">⬇ Baixar backup (JSON)</button>
+  </div>`;
+}
+
+// ---------- Modals ----------
+const modal=h=>$('#m').innerHTML=`<div class="mb" onclick="if(event.target===this)this.remove()"><div class="md">${h}</div></div>`;
+const closeModal=()=>$('#m').innerHTML='';
+
+function authModal(){
+  modal(`<h2>Entrar</h2>
+  <p>Entre na sua conta para acompanhar seus horários e selos.</p>
+  <form data-f="loginForm">
+    <label>E-mail</label><input name="email" type="email" required>
+    <label>Senha</label><input name="password" type="password" required>
+    <div class="tb" style="margin-top:12px">
+      <button class="btn pri">Entrar</button>
+      <button type="button" class="btn soft" data-a="signupModal">Criar conta</button>
+      <button type="button" class="btn" data-a="cx">Fechar</button>
+    </div>
+  </form>`);
+}
+function signupModal(){
+  modal(`<h2>Criar conta</h2>
+  <form data-f="signupForm">
+    <label>Seu nome</label><input name="fullName" required>
+    <label>E-mail</label><input name="email" type="email" required>
+    <label>Senha (mín. 6 caracteres)</label><input name="password" type="password" minlength="6" required>
+    <div class="tb" style="margin-top:12px">
+      <button class="btn pri">Cadastrar</button>
+      <button type="button" class="btn" data-a="cx">Fechar</button>
+    </div>
+  </form>`);
+}
+function accountModal(){
+  modal(`<h2>Sua conta</h2>
+  <p><b>${esc(sbProfile?.full_name||'Cliente')}</b><br>${esc(sbSession?.user?.email||'')}</p>
+  <div class="tb" style="margin-top:12px">
+    <button class="btn soft" data-a="cx">Fechar</button>
+    <button class="btn dg" data-a="logout">Sair</button>
+  </div>`);
+}
+
+// ---------- Events ----------
+document.addEventListener('click',async e=>{
+  const t=e.target.closest('[data-a]');if(!t)return;
+  const a=t.dataset.a,id=t.dataset.id;
+  if(a==='go'){S.tab=t.dataset.t;window.scrollTo(0,0);render()}
+  if(a==='aTab'){S.aTab=t.dataset.t;window.scrollTo(0,0);render()}
+  if(a==='cx')closeModal();
+  if(a==='authModal')authModal();
+  if(a==='signupModal')signupModal();
+  if(a==='accountModal')accountModal();
+  if(a==='openAdmin'){S.mode='admin';S.aTab='ag';window.scrollTo(0,0);render()}
+  if(a==='exitAdmin'){S.mode='client';S.tab='cat';window.scrollTo(0,0);render()}
+  if(a==='toggleCart'){
+    const i=cart.findIndex(x=>x.id===id);
+    if(i>=0)cart.splice(i,1);
+    else{const s=db.services.find(x=>x.id===id);if(s)cart.push(s);toast('Adicionado ao carrinho')}
+    render();
+  }
+  if(a==='pickSlot'){S.selSlot=t.dataset.h;render()}
+  if(a==='applyCoupon'||a==='useCoupon'){
+    const code=(a==='useCoupon'?t.dataset.code:($('#cupInput')?.value||'')).trim().toUpperCase();
+    const c=db.coupons.find(x=>x.active&&x.code.toUpperCase()===code);
+    if(!c)return toast('Cupom inválido ou expirado');
+    appliedCoupon=c;toast('Cupom '+c.code+' aplicado!');
+    if(a==='useCoupon')S.tab='cart';
+    render();
+  }
+  if(a==='confirmOrder'){
+    const name=($('#cName')?.value||'').trim(),phone=($('#cPhone')?.value||'').trim();
+    if(!S.selSlot)return toast('Escolha um horário');
+    if(!name||!phone)return toast('Preencha nome e WhatsApp');
+    S.aName=name;S.aPhone=phone;
+    const {dur,total}=cartTotals();
+    const ap={
+      id:uid(),date:S.cur,s:S.selSlot,e:ft(tm(S.selSlot)+dur),
+      name,ph:phone,email:sbSession?.user?.email||'',
+      sv:cart.map(x=>x.n).join(' + '),v:total,
+      coupon:appliedCoupon?.code||'',st:'Agendado'
+    };
+    db.appts.push(ap);await save();
+    cart=[];appliedCoupon=null;S.selSlot='';S.tab='me';
+    toast('✓ Agendamento confirmado!');render();
+  }
+  if(a==='setSt'){
+    const ap=db.appts.find(x=>x.id===id);if(ap){ap.st=t.dataset.st;await save();toast('Atualizado: '+t.dataset.st);render()}
+  }
+  if(a==='aAllDates'){S.aDate='';render()}
+  if(a==='aNewAppt'){
+    modal(`<h2>Novo agendamento</h2><form data-f="admAppt">
+      <label>Cliente</label><input name="name" required>
+      <label>WhatsApp</label><input name="ph" type="tel">
+      <div class="g2">
+        <div><label>Data</label><input name="date" type="date" value="${S.aDate||today()}" required></div>
+        <div><label>Início</label><input name="s" type="time" value="09:00" required></div>
+      </div>
+      <label>Serviço</label><select name="sv">${db.services.map(s=>`<option value="${esc(s.n)}" data-p="${s.p}" data-d="${s.d}">${esc(s.n)} (${R(s.p)})</option>`).join('')}</select>
+      <div class="tb" style="margin-top:12px"><button class="btn pri">Salvar</button><button type="button" class="btn" data-a="cx">Fechar</button></div>
+    </form>`);
+  }
+  if(a==='delCoupon'){db.coupons=db.coupons.filter(x=>x.id!==id);await save();render()}
+  if(a==='delSvc'){db.services=db.services.filter(x=>x.id!==id);await save();render()}
+  if(a==='exportJson'){
+    const el=document.createElement('a');el.href=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));
+    el.download=`jessica-nails-backup-${today()}.json`;el.click();
+  }
+  if(a==='logout'){
+    try{await window.JessicaSupabase?.signOut?.()}catch{}
+    sbSession=null;sbProfile=null;closeModal();toast('Você saiu');render();
+  }
+});
+
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.dataset.a==='pickDate'){S.cur=t.value;S.selSlot='';render()}
+  if(t.dataset.a==='aPickDate'){S.aDate=t.value;render()}
+});
+
+document.addEventListener('submit',async e=>{
+  e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),k=e.target.dataset.f;
+  if(k==='loginForm'){
+    try{await window.JessicaSupabase.signInWithEmail(f.email.trim(),f.password);closeModal();await trySyncSupabase();toast('Bem-vinda de volta!')}
+    catch(err){toast('E-mail ou senha inválidos')}
+  }
+  if(k==='signupForm'){
+    try{await window.JessicaSupabase.signUpClient({email:f.email.trim(),password:f.password,fullName:f.fullName.trim()});closeModal();toast('Conta criada! Verifique seu e-mail.')}
+    catch(err){toast(err?.message||'Erro ao cadastrar')}
+  }
+  if(k==='loyForm'){db.loyalty={goal:Math.max(2,+f.goal||10),reward:f.reward.trim()};await save();toast('Fidelidade atualizada');render()}
+  if(k==='cupForm'){db.coupons.push({id:uid(),code:f.code.trim().toUpperCase(),type:f.type,value:+f.value,desc:f.desc.trim(),active:true});await save();toast('Cupom criado');render()}
+  if(k==='svcForm'){db.services.push({id:uid(),n:f.n.trim(),p:+f.p,d:+f.d,desc:f.desc.trim(),active:true});await save();toast('Serviço adicionado');render()}
+  if(k==='admAppt'){
+    const sv=db.services.find(x=>x.n===f.sv)||{p:0,d:60};
+    db.appts.push({id:uid(),name:f.name.trim(),ph:f.ph.trim(),date:f.date,s:f.s,e:ft(tm(f.s)+sv.d),sv:f.sv,v:sv.p,st:'Agendado'});
+    await save();closeModal();toast('Agendado!');render();
+  }
+});
+
+(async()=>{
+  try{idb=await idbOpen();db={...def(),...(await idbGet()||{})};if(!await idbGet())await save()}
+  catch{db=def()}
+  render();
+  setTimeout(trySyncSupabase,200);
+})();
+</script>
+</body>
+</html>
