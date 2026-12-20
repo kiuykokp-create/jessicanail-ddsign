@@ -33,7 +33,7 @@ p{margin:6px 0;color:var(--muted)}
 
 /* Banner "Quem sou eu" no topo */
 .about-banner{
-  position:relative;overflow:hidden;border-radius:26px;padding:26px 22px;margin-bottom:18px;
+  position:relative;overflow:hidden;border-radius:28px;padding:28px 22px;margin-bottom:16px;
   background:linear-gradient(135deg,#fbf1ec 0%,#f1d8d1 55%,#e8c4bc 100%);
   border:1px solid var(--line);box-shadow:var(--shadow);animation:heroIn .5s cubic-bezier(.16,1,.3,1) both;
 }
@@ -44,19 +44,63 @@ p{margin:6px 0;color:var(--muted)}
 }
 .about-banner.has-img::after{
   content:'';position:absolute;inset:0;z-index:1;
-  background:linear-gradient(90deg,rgba(35,22,18,.78) 0%,rgba(35,22,18,.42) 65%,rgba(35,22,18,.22) 100%);
+  background:linear-gradient(90deg,rgba(35,22,18,.82) 0%,rgba(35,22,18,.48) 65%,rgba(35,22,18,.24) 100%);
 }
-.about-banner .content{position:relative;z-index:2;max-width:620px}
+.about-banner .content{position:relative;z-index:2;max-width:640px}
 .about-banner h1{color:#4f352c}
 .about-banner.has-img h1,.about-banner.has-img p{color:#fff}
-.about-banner p{color:#654c41;margin:8px 0 14px}
-.story-pill{
-  display:inline-flex;align-items:center;gap:6px;
-  background:rgba(255,255,255,.9);border:1px solid rgba(201,143,138,.4);
-  color:#5a3d34;border-radius:999px;padding:6px 13px;font:600 12.5px Inter;
-  cursor:pointer;margin-bottom:10px;transition:transform .15s ease,background .2s ease;
+.about-banner p{color:#654c41;margin:8px 0 16px}
+
+.story-cta{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(135deg,#d39791 0%,#b4746e 100%);
+  color:#fff;border:2px solid rgba(255,255,255,.75);
+  border-radius:999px;padding:14px 24px;min-height:52px;
+  font:700 15.5px Inter;letter-spacing:.2px;cursor:pointer;
+  box-shadow:0 12px 28px rgba(138,76,70,.34);
+  transition:transform .18s ease,box-shadow .22s ease,filter .2s ease;
+  animation:pulseGlow 2.8s ease-in-out infinite;
 }
-.story-pill:hover{background:#fff;transform:translateY(-1px)}
+.story-cta:hover{transform:translateY(-2px) scale(1.015);filter:brightness(1.04);box-shadow:0 16px 34px rgba(138,76,70,.42)}
+@keyframes pulseGlow{0%,100%{box-shadow:0 12px 28px rgba(138,76,70,.32)}50%{box-shadow:0 14px 36px rgba(201,143,138,.58)}}
+
+/* Carrossel do Portfólio logo abaixo do banner */
+.carousel-wrap{
+  position:relative;background:var(--card);border:1px solid var(--line);
+  border-radius:24px;padding:16px;margin-bottom:18px;box-shadow:var(--shadow);
+  animation:cardIn .45s ease both;
+}
+.carousel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.carousel-nav{display:flex;gap:8px;align-items:center}
+.nav-arrow{
+  width:40px;height:40px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:#4f352c;font:700 20px Inter;cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 4px 12px rgba(74,58,51,.08);
+  transition:transform .15s ease,background .2s ease;
+}
+.nav-arrow:hover{background:var(--rose-l);transform:scale(1.06)}
+.carousel-viewport{overflow:hidden;border-radius:18px;touch-action:pan-y}
+.carousel-track{
+  display:flex;gap:12px;
+  transition:transform .48s cubic-bezier(.22,1,.36,1);
+  will-change:transform;
+}
+.slide-card{
+  flex:0 0 100%;min-width:100%;
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:0 8px 22px rgba(74,58,51,.06);
+}
+@media(min-width:640px){
+  .slide-card{flex:0 0 calc(50% - 6px);min-width:calc(50% - 6px)}
+}
+@media(min-width:900px){
+  .slide-card{flex:0 0 calc(33.333% - 8px);min-width:calc(33.333% - 8px)}
+}
+.slide-img{width:100%;height:230px;object-fit:cover;background:var(--nude);display:block;cursor:zoom-in;transition:transform .38s ease}
+.slide-card:hover .slide-img{transform:scale(1.03)}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:12px}
+.dot{width:8px;height:8px;border-radius:999px;border:0;background:#decbc2;cursor:pointer;padding:0;transition:all .24s ease}
+.dot.on{width:24px;background:var(--rose)}
 
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
 .chip{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 12.5px Inter;color:var(--muted);cursor:pointer;transition:all .18s ease}
@@ -74,7 +118,7 @@ p{margin:6px 0;color:var(--muted)}
 .svc-meta{font-size:12.5px;color:var(--muted)}
 .svc-price{font:700 16px Inter;color:#6b4a40;white-space:nowrap}
 .btn{font:600 14px Inter;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:12px;cursor:pointer;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;transition:transform .12s ease,background .2s ease,box-shadow .2s ease}
-.btn:active,.pill-btn:active,.slot:active,.story-pill:active{transform:scale(.96)}
+.btn:active,.pill-btn:active,.slot:active,.story-cta:active,.nav-arrow:active{transform:scale(.96)}
 .btn.pri{background:var(--rose);color:#fff;border-color:var(--rose)}
 .btn.pri:hover{background:var(--rose-d)}
 .btn.soft{background:var(--rose-l);color:#6b4a40;border-color:#e9d0ca}
@@ -153,8 +197,8 @@ dg=s=>String(s||'').replace(/\D/g,''),today=()=>iso(new Date()),curMonth=()=>tod
 const SC={Agendado:'#b08968',Confirmado:'#5f8d4e','Em atendimento':'#3d85c6',Concluído:'#7e6bc4',Cancelado:'#aaa'};
 const CATS=['Todos','Alongamento','Gel','Manicure/Pedicure','Nail Art'];
 
-let db,idb,cart=[],appliedCoupon=null,adminUnlocked=false;
-let S={mode:'client',tab:'cat',catFilter:'Todos',portFilter:'Todos',cur:today(),selSlot:'',aTab:'ag',aDate:today(),aMonth:curMonth(),aName:'',aPhone:'',clientSearch:''};
+let db,idb,cart=[],appliedCoupon=null,adminUnlocked=false,touchStartX=0;
+let S={mode:'client',tab:'cat',catFilter:'Todos',portFilter:'Todos',slideIdx:0,cur:today(),selSlot:'',aTab:'ag',aDate:today(),aMonth:curMonth(),aName:'',aPhone:'',clientSearch:''};
 
 const def=()=>({
   studio:{
@@ -179,7 +223,8 @@ const def=()=>({
   ].map(([n,p,d,cat,desc,img])=>({id:uid(),n,p,d,cat,desc,img,active:true})),
   portfolio:[
     {id:uid(),title:'Amendoada Nude Rosé',cat:'Alongamento',img:'',notes:'Acabamento natural com brilho gel'},
-    {id:uid(),title:'Francesinha Clássica',cat:'Gel',img:'',notes:'Delicada para o dia a dia'}
+    {id:uid(),title:'Francesinha Clássica',cat:'Gel',img:'',notes:'Delicada para o dia a dia'},
+    {id:uid(),title:'Banho de Gel Rosê',cat:'Gel',img:'',notes:'Brilho espelhado e resistência'}
   ],
   coupons:[
     {id:uid(),code:'BEMVINDA10',type:'pct',value:10,active:true,desc:'10% OFF na primeira visita'},
@@ -192,7 +237,7 @@ const def=()=>({
   appts:[]
 });
 
-const idbOpen=()=>new Promise((ok,no)=>{const r=indexedDB.open('jessica-nails-v8',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const idbOpen=()=>new Promise((ok,no)=>{const r=indexedDB.open('jessica-nails-v9',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const idbGet=()=>new Promise((ok,no)=>{const r=idb.transaction('kv').objectStore('kv').get('db');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const idbPut=v=>new Promise((ok,no)=>{const t=idb.transaction('kv','readwrite');t.objectStore('kv').put(v,'db');t.oncomplete=ok;t.onerror=()=>no(t.error)});
 
@@ -286,8 +331,8 @@ function render(){
     app.innerHTML={ag:adminAg,cli:adminCli,svc:adminSvc,port:adminPort,mkt:adminMkt,fin:adminFin}[S.aTab]();
     return;
   }
-  nv.innerHTML=[['cat','💅','Catálogo'],['port','🖼️','Portfólio'],['cart','🛍️','Carrinho'+(cart.length?` (${cart.length})`:'')],[ 'fid','✨','Fidelidade'],['me','📋','Horários']].map(([k,i,t])=>`<button class="${S.tab===k?'on':''}" data-a="go" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
-  app.innerHTML={cat:viewCat,port:viewPort,cart:viewCart,fid:viewFid,me:viewMe}[S.tab]();
+  nv.innerHTML=[['cat','💅','Catálogo'],['cart','🛍️','Carrinho'+(cart.length?` (${cart.length})`:'')],[ 'fid','✨','Fidelidade'],['me','📋','Horários']].map(([k,i,t])=>`<button class="${S.tab===k?'on':''}" data-a="go" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
+  app.innerHTML={cat:viewCat,cart:viewCart,fid:viewFid,me:viewMe}[S.tab]();
 
   if(cart.length&&S.tab==='cat'){
     const {total,dur}=cartTotals();
@@ -295,25 +340,55 @@ function render(){
   }else cb.innerHTML='';
 }
 
+function applyCarouselTransform(){
+  const track=$('#portTrack');
+  if(!track)return;
+  const card=track.querySelector('.slide-card');
+  const step=(card?card.getBoundingClientRect().width:track.clientWidth)+12;
+  track.style.transform=`translateX(-${S.slideIdx*step}px)`;
+  document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('on',i===S.slideIdx));
+}
+
 function viewCat(){
   const list=db.services.filter(s=>s.active!==false&&(S.catFilter==='Todos'||s.cat===S.catFilter));
   const activeCoupons=db.coupons.filter(c=>c.active);
+  const portList=db.portfolio.filter(p=>S.portFilter==='Todos'||p.cat===S.portFilter);
   const st=db.studio;
   const hasImg=Boolean(st.aboutBannerImg);
+  if(S.slideIdx>=portList.length)S.slideIdx=0;
+
   return `
   <section class="about-banner ${hasImg?'has-img':''}">
     ${hasImg?`<img class="bg-img" src="${esc(st.aboutBannerImg)}" alt="${esc(st.aboutTitle||'Quem sou eu')}" data-a="zoom" data-src="${esc(st.aboutBannerImg)}">`:''}
     <div class="content">
-      <button class="story-pill" data-a="storyModal">✨ Quem sou eu · Ler história completa</button>
       <h1>${esc(st.aboutTitle||'Quem sou eu & a história do estúdio')}</h1>
       <p>${esc((st.aboutText||'').split('\n')[0]||'')}</p>
       <div class="tb">
-        <button class="pill-btn pri" data-a="go" data-t="port">🖼️ Ver portfólio</button>
-        <button class="pill-btn" data-a="storyModal">Ler mais</button>
-        <a class="pill-btn" href="${esc(st.instagram||'https://instagram.com/')}" target="_blank" rel="noopener">Instagram</a>
+        <button class="story-cta" data-a="storyModal">✨ QUEM SOU EU · CONHECER A HISTÓRIA</button>
       </div>
     </div>
   </section>
+
+  <section class="carousel-wrap">
+    <div class="carousel-head">
+      <div><h2 style="margin:0">Portfólio em destaque</h2><small style="color:var(--muted)">Passe para o lado ou toque para ampliar</small></div>
+      <div class="carousel-nav">
+        <button class="nav-arrow" data-a="prevSlide" aria-label="Anterior">‹</button>
+        <button class="nav-arrow" data-a="nextSlide" aria-label="Próximo">›</button>
+      </div>
+    </div>
+    <div class="chips" style="margin:0 0 12px">${CATS.map(c=>`<button class="chip ${S.portFilter===c?'on':''}" data-a="portFilter" data-v="${c}">${c}</button>`).join('')}</div>
+    <div class="carousel-viewport" id="portViewport">
+      <div class="carousel-track" id="portTrack">
+        ${portList.map(p=>`<div class="slide-card">
+          ${p.img?`<img class="slide-img" src="${esc(p.img)}" alt="${esc(p.title)}" data-a="zoom" data-src="${esc(p.img)}">`:`<div class="thumb-ph" style="height:230px">Foto em breve</div>`}
+          <div class="pad"><span class="badge rose" style="align-self:flex-start">${esc(p.cat||'Nail Art')}</span><div class="svc-name">${esc(p.title)}</div><div class="svc-meta">${esc(p.notes||'')}</div></div>
+        </div>`).join('')||'<div class="slide-card"><div class="pad">Nenhuma foto nesta categoria.</div></div>'}
+      </div>
+    </div>
+    ${portList.length>1?`<div class="dots">${portList.map((_,i)=>`<button class="dot ${i===S.slideIdx?'on':''}" data-a="goSlide" data-i="${i}" aria-label="Slide ${i+1}"></button>`).join('')}</div>`:''}
+  </section>
+
   ${activeCoupons.length?`<div class="card" style="padding:12px 14px"><div class="tb" style="margin:0"><b>🎟️ Cupons ativos:</b> ${activeCoupons.map(c=>`<span class="badge ok">${esc(c.code)}</span>`).join(' ')}</div></div>`:''}
   <h2>Catálogo de serviços</h2>
   <div class="chips">${CATS.map(c=>`<button class="chip ${S.catFilter===c?'on':''}" data-a="catFilter" data-v="${c}">${c}</button>`).join('')}</div>
@@ -330,19 +405,6 @@ function viewCat(){
     }).join('')}
   </div>
   <div class="footer-admin">Jessica Nails Design · <button data-a="openAdmin">🔒 Área da Jessica</button></div>`;
-}
-
-function viewPort(){
-  const list=db.portfolio.filter(p=>S.portFilter==='Todos'||p.cat===S.portFilter);
-  return `<h2>Portfólio</h2><p>Toque em qualquer foto para ampliar.</p>
-  <div class="chips">${CATS.map(c=>`<button class="chip ${S.portFilter===c?'on':''}" data-a="portFilter" data-v="${c}">${c}</button>`).join('')}</div>
-  <div class="grid">
-    ${list.map((p,idx)=>`<div class="port-card" style="animation-delay:${Math.min(idx*45,260)}ms">
-      ${p.img?`<img class="thumb" src="${esc(p.img)}" alt="${esc(p.title)}" data-a="zoom" data-src="${esc(p.img)}">`:`<div class="thumb-ph">Foto em breve</div>`}
-      <div class="pad"><span class="badge rose" style="align-self:flex-start">${esc(p.cat||'Nail Art')}</span><div class="svc-name">${esc(p.title)}</div><div class="svc-meta">${esc(p.notes||'')}</div></div>
-    </div>`).join('')}
-  </div>
-  <div class="footer-admin"><button data-a="openAdmin">🔒 Área da Jessica</button></div>`;
 }
 
 function viewCart(){
@@ -452,13 +514,13 @@ function adminSvc(){
 }
 
 function adminPort(){
-  return `<h2>Portfólio (Somente Admin)</h2>
+  return `<h2>Portfólio do Carrossel (Somente Admin)</h2>
   <div class="card"><form data-f="portAdd" class="g2">
     <div><label>Título</label><input name="title" required></div>
     <div><label>Categoria</label><select name="cat">${CATS.filter(c=>c!=='Todos').map(c=>`<option>${c}</option>`).join('')}</select></div>
     <div style="grid-column:1/-1"><label>Foto</label><input name="imgFile" type="file" accept="image/*" required></div>
     <div style="grid-column:1/-1"><label>Observação</label><input name="notes"></div>
-    <button class="btn pri sm">+ Publicar</button>
+    <button class="btn pri sm">+ Publicar no carrossel</button>
   </form></div>
   <div class="grid">${db.portfolio.map(p=>`<div class="port-card">
     ${p.img?`<img class="thumb" src="${esc(p.img)}" data-a="zoom" data-src="${esc(p.img)}">`:`<div class="thumb-ph">Sem foto</div>`}
@@ -539,19 +601,40 @@ function editSvcModal(id){
   </form>`);
 }
 
+document.addEventListener('touchstart',e=>{
+  const vp=e.target.closest('#portViewport');
+  if(vp)touchStartX=e.touches[0].clientX;
+},{passive:true});
+
+document.addEventListener('touchend',e=>{
+  const vp=e.target.closest('#portViewport');
+  if(!vp)return;
+  const dx=e.changedTouches[0].clientX-touchStartX;
+  const total=db.portfolio.filter(p=>S.portFilter==='Todos'||p.cat===S.portFilter).length;
+  if(Math.abs(dx)>42&&total>1){
+    S.slideIdx=dx<0?(S.slideIdx+1)%total:(S.slideIdx-1+total)%total;
+    applyCarouselTransform();
+  }
+},{passive:true});
+
+window.addEventListener('resize',()=>requestAnimationFrame(applyCarouselTransform));
+
 document.addEventListener('click',async e=>{
   const t=e.target.closest('[data-a]');if(!t)return;
   const a=t.dataset.a,id=t.dataset.id;
   if(a==='go'){S.tab=t.dataset.t;window.scrollTo(0,0);render()}
-  if(a==='goCatClose'){S.mode='client';S.tab='cat';closeModal();render()}
+  if(a==='goCatClose'){S.mode='client';S.tab='cat';closeModal();render();requestAnimationFrame(applyCarouselTransform)}
   if(a==='aTab'){S.aTab=t.dataset.t;window.scrollTo(0,0);render()}
   if(a==='catFilter'){S.catFilter=t.dataset.v;render()}
-  if(a==='portFilter'){S.portFilter=t.dataset.v;render()}
+  if(a==='portFilter'){S.portFilter=t.dataset.v;S.slideIdx=0;render();requestAnimationFrame(applyCarouselTransform)}
+  if(a==='prevSlide'){const total=db.portfolio.filter(p=>S.portFilter==='Todos'||p.cat===S.portFilter).length;if(total>1){S.slideIdx=(S.slideIdx-1+total)%total;applyCarouselTransform()}}
+  if(a==='nextSlide'){const total=db.portfolio.filter(p=>S.portFilter==='Todos'||p.cat===S.portFilter).length;if(total>1){S.slideIdx=(S.slideIdx+1)%total;applyCarouselTransform()}}
+  if(a==='goSlide'){S.slideIdx=+t.dataset.i||0;applyCarouselTransform()}
   if(a==='storyModal')storyModal();
   if(a==='zoom')modal(`<img class="lightbox-img" src="${esc(t.dataset.src)}"><div class="tb" style="margin-top:12px"><button class="btn full" data-a="cx">Fechar</button></div>`);
   if(a==='cx')closeModal();
   if(a==='openAdmin'){if(adminUnlocked){S.mode='admin';S.aTab='ag';render()}else adminPinModal()}
-  if(a==='exitAdmin'){S.mode='client';S.tab='cat';render()}
+  if(a==='exitAdmin'){S.mode='client';S.tab='cat';render();requestAnimationFrame(applyCarouselTransform)}
   if(a==='toggleCart'){const i=cart.findIndex(x=>x.id===id);if(i>=0)cart.splice(i,1);else{const s=db.services.find(x=>x.id===id);if(s)cart.push(s);toast('Adicionado ao carrinho')}render()}
   if(a==='pickSlot'){S.selSlot=t.dataset.h;render()}
   if(a==='copyPix'){navigator.clipboard?.writeText(db.studio.pixKey||'');toast('Chave Pix copiada!')}
@@ -610,7 +693,7 @@ document.addEventListener('submit',async e=>{
   if(k==='adminPinForm'){if(f.pin===db.studio.adminPin){adminUnlocked=true;closeModal();S.mode='admin';S.aTab='ag';toast('Área da Jessica liberada');render()}else toast('PIN incorreto')}
   if(k==='svcAdd'){const img=await compressImage(form.querySelector('[name=imgFile]')?.files?.[0],900);db.services.unshift({id:uid(),n:f.n.trim(),cat:f.cat,p:+f.p,d:+f.d,desc:f.desc.trim(),img,active:true});await save();toast('Serviço salvo');render()}
   if(k==='svcEdit'){const s=db.services.find(x=>x.id===f.id);if(s){s.n=f.n.trim();s.cat=f.cat;s.p=+f.p;s.d=+f.d;s.desc=f.desc.trim();await save();closeModal();toast('Serviço atualizado');render()}}
-  if(k==='portAdd'){const img=await compressImage(form.querySelector('[name=imgFile]')?.files?.[0],900);db.portfolio.unshift({id:uid(),title:f.title.trim(),cat:f.cat,notes:f.notes.trim(),img});await save();toast('Foto publicada');render()}
+  if(k==='portAdd'){const img=await compressImage(form.querySelector('[name=imgFile]')?.files?.[0],900);db.portfolio.unshift({id:uid(),title:f.title.trim(),cat:f.cat,notes:f.notes.trim(),img});await save();toast('Foto publicada no carrossel');render()}
   if(k==='cupAdd'){db.coupons.push({id:uid(),code:f.code.trim().toUpperCase(),type:f.type,value:+f.value,desc:f.desc.trim(),active:true});await save();toast('Cupom criado');render()}
   if(k==='studioSave'){
     const bannerFile=form.querySelector('[name=bannerFile]')?.files?.[0];
@@ -623,6 +706,7 @@ document.addEventListener('submit',async e=>{
 (async()=>{
   try{idb=await idbOpen();db={...def(),...(await idbGet()||{})};if(!await idbGet())await save()}catch{db=def()}
   render();
+  requestAnimationFrame(applyCarouselTransform);
 })();
 </script>
 </body>
