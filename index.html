@@ -15,50 +15,59 @@
 :root{
   --bg:#fcf8f5;--card:#ffffff;--ink:#3e2f28;--muted:#8a7266;
   --rose:#c98f8a;--rose-d:#b1746f;--rose-l:#f5e7e4;--nude:#f3e8df;
-  --line:#ede1d6;--ok:#5f8d4e;--ok-l:#eaf3e6;--warn:#c0504d;--shadow:0 8px 28px rgba(74,58,51,.06);
+  --line:#ede1d6;--ok:#5f8d4e;--ok-l:#eaf3e6;--warn:#c0504d;--shadow:0 10px 30px rgba(74,58,51,.07);
   --r:18px;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 116px}
-header{position:sticky;top:0;z-index:10;background:rgba(252,248,245,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.48 Inter,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 116px;overflow-x:hidden}
+header{position:sticky;top:0;z-index:20;background:rgba(252,248,245,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .brand{cursor:pointer}.brand b{font:700 21px 'Cormorant Garamond',serif;letter-spacing:1.5px;display:block;color:#5a3d34;line-height:1}.brand small{letter-spacing:3.5px;font-size:10px;color:var(--muted);text-transform:uppercase}
 .hdr-r{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.pill-btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 12px;font:600 12.5px Inter;cursor:pointer;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;text-decoration:none}
+.pill-btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 12px;font:600 12.5px Inter;cursor:pointer;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;text-decoration:none;transition:transform .14s ease,background .2s ease}
 .pill-btn.pri{background:var(--rose);color:#fff;border-color:var(--rose)}
+.pill-btn:hover{transform:translateY(-1px)}
 main{max-width:980px;margin:0 auto;padding:16px}
 h1,h2,h3{font-family:'Cormorant Garamond',serif;margin:0 0 8px;color:#4f352c}
-h1{font-size:31px;line-height:1.1}h2{font-size:26px}h3{font-size:20px;margin-top:16px}
+h1{font-size:32px;line-height:1.08}h2{font-size:26px}h3{font-size:21px;margin-top:16px}
 p{margin:6px 0;color:var(--muted)}
-.hero{background:linear-gradient(135deg,#f8ece6 0%,#edd1ca 100%);border-radius:24px;padding:22px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
-.hero p{color:#6a5146;max-width:580px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#fbf1ec 0%,#f1d8d1 55%,#e8c4bc 100%);border-radius:26px;padding:24px 22px;margin-bottom:18px;box-shadow:var(--shadow);animation:heroIn .55s cubic-bezier(.16,1,.3,1) both}
+.hero::after{content:'';position:absolute;inset:-40% -20%;background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.55),transparent 55%);pointer-events:none;animation:glowFloat 6s ease-in-out infinite alternate}
+.hero>*{position:relative;z-index:1}
+.hero p{color:#654c41;max-width:580px}
+.story-pill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.82);border:1px solid rgba(201,143,138,.35);color:#5a3d34;border-radius:999px;padding:6px 12px;font:600 12.5px Inter;cursor:pointer;margin-bottom:10px;transition:transform .15s ease,background .2s ease}
+.story-pill:hover{background:#fff;transform:translateY(-1px)}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
-.chip{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 12.5px Inter;color:var(--muted);cursor:pointer}
-.chip.on{background:#4f352c;color:#fff;border-color:#4f352c}
+.chip{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 12.5px Inter;color:var(--muted);cursor:pointer;transition:all .18s ease}
+.chip.on{background:#4f352c;color:#fff;border-color:#4f352c;transform:translateY(-1px)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.svc-card,.port-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between}
+.svc-card,.port-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between;transition:transform .22s ease,box-shadow .22s ease;animation:cardIn .42s cubic-bezier(.16,1,.3,1) both}
+.svc-card:hover,.port-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(74,58,51,.11)}
 .svc-card.in-cart{border-color:var(--rose);background:#fff9f8}
-.thumb{width:100%;height:168px;object-fit:cover;background:var(--nude);display:block;cursor:zoom-in}
+.thumb{width:100%;height:168px;object-fit:cover;background:var(--nude);display:block;cursor:zoom-in;transition:transform .35s ease}
+.svc-card:hover .thumb,.port-card:hover .thumb{transform:scale(1.03)}
 .thumb-ph{width:100%;height:130px;background:linear-gradient(135deg,#f5e7e4,#efe0d5);display:flex;align-items:center;justify-content:center;color:#8a6a5e;font:600 13px Inter}
-.pad{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pad{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1;background:#fff;position:relative}
 .svc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .svc-name{font:600 16px Inter;color:var(--ink)}
 .svc-meta{font-size:12.5px;color:var(--muted)}
 .svc-price{font:700 16px Inter;color:#6b4a40;white-space:nowrap}
-.btn{font:600 14px Inter;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:12px;cursor:pointer;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none}
+.btn{font:600 14px Inter;border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:12px;cursor:pointer;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;transition:transform .12s ease,background .2s ease,box-shadow .2s ease}
+.btn:active,.pill-btn:active,.slot:active,.story-pill:active{transform:scale(.96)}
 .btn.pri{background:var(--rose);color:#fff;border-color:var(--rose)}
+.btn.pri:hover{background:var(--rose-d)}
 .btn.soft{background:var(--rose-l);color:#6b4a40;border-color:#e9d0ca}
 .btn.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
 .btn.mp{background:#009ee3;color:#fff;border-color:#009ee3}
 .btn.dg{color:var(--warn);border-color:#f0d4d3;background:#fff8f8}
 .btn.sm{padding:6px 10px;min-height:34px;font-size:12.5px;border-radius:10px}
 .btn.full{width:100%}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);margin-bottom:12px;animation:cardIn .38s ease both}
 .cards-stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}
 .stat small{color:var(--muted);display:block;font-size:12px}.stat b{font-size:21px;color:#4f352c}
 .stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
-.stamp{aspect-ratio:1;border-radius:14px;border:1.5px dashed #d8c2b7;display:flex;align-items:center;justify-content:center;font-size:20px;color:#cbb2a6;background:#fdfaf7}
-.stamp.on{border:1.5px solid var(--rose);background:var(--rose-l);color:var(--rose-d)}
+.stamp{aspect-ratio:1;border-radius:14px;border:1.5px dashed #d8c2b7;display:flex;align-items:center;justify-content:center;font-size:20px;color:#cbb2a6;background:#fdfaf7;transition:transform .2s ease}
+.stamp.on{border:1.5px solid var(--rose);background:var(--rose-l);color:var(--rose-d);transform:scale(1.02)}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:0}
 .badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;background:var(--nude);color:#6b4a40}
@@ -67,31 +76,29 @@ p{margin:6px 0;color:var(--muted)}
 .slot{padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;font:600 13px Inter;cursor:pointer}
 .slot.on{background:var(--rose);color:#fff;border-color:var(--rose)}
 input,select,textarea{width:100%;font:15px Inter;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+textarea{min-height:92px;resize:vertical}
 label{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin:10px 0 4px}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media(max-width:540px){.g2{grid-template-columns:1fr}}
 .tb{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
-.cart-bar{position:fixed;left:12px;right:12px;bottom:76px;z-index:12;max-width:560px;margin:0 auto;background:#4f352c;color:#fff;border-radius:18px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 12px 30px rgba(0,0,0,.18);cursor:pointer;animation:slideUp .3s ease backwards}
-nav{position:fixed;bottom:0;left:0;right:0;z-index:15;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.cart-bar{position:fixed;left:12px;right:12px;bottom:76px;z-index:25;max-width:560px;margin:0 auto;background:#4f352c;color:#fff;border-radius:18px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 12px 30px rgba(0,0,0,.22);cursor:pointer;animation:cardIn .3s ease both}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
 nav button{flex:1;border:0;background:none;padding:6px 2px;font:600 11px Inter;color:var(--muted);border-radius:12px;cursor:pointer;transition:background .2s,color .2s,transform .12s}
 nav button:active{transform:scale(.94)}
 nav button.on{background:var(--rose-l);color:#5a3d34}nav span{display:block;font-size:18px;margin-bottom:2px}
-
-.mb{position:fixed;inset:0;background:rgba(30,20,16,.58);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px;z-index:40;animation:fadeIn .25s ease forwards}
-.md{background:var(--bg);width:100%;max-width:480px;max-height:90vh;overflow:auto;padding:22px 20px;border-radius:24px;box-shadow:0 20px 60px rgba(30,20,16,.28);border:1px solid rgba(255,255,255,.7);animation:popIn .3s cubic-bezier(.16,1,.3,1) forwards}
-.lightbox-img{width:100%;max-height:70vh;object-fit:contain;border-radius:16px;background:#1d1512}
-
+.mb{position:fixed;inset:0;width:100vw;height:100dvh;background:rgba(34,23,18,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:18px;z-index:9999;overflow:auto;animation:fadeIn .22s ease both}
+.md{position:relative;margin:0;background:var(--bg);width:100%;max-width:450px;max-height:86dvh;overflow:auto;padding:24px 22px;border-radius:26px;box-shadow:0 24px 70px rgba(25,15,10,.36);border:1px solid rgba(255,255,255,.85);animation:popCenter .32s cubic-bezier(.16,1,.3,1) both}
+.story-quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--rose);border-radius:16px;padding:14px;margin:10px 0;color:#4f352c;font-size:14.5px;line-height:1.6;white-space:pre-line}
+.lightbox-img{width:100%;max-height:68dvh;object-fit:contain;border-radius:16px;background:#1d1512}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
-@keyframes popIn{from{opacity:0;transform:scale(.92) translateY(12px)}to{opacity:1;transform:scale(1) translateY(0)}}
-@keyframes slideUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.hero,.svc-card,.port-card,.card,.ap{animation:slideUp .32s ease backwards}
-.btn,.pill-btn,.slot{transition:transform .12s ease,background .2s ease}
-.btn:active,.pill-btn:active,.slot:active{transform:scale(.96)}
-
+@keyframes popCenter{from{opacity:0;transform:scale(.88) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes heroIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes cardIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes glowFloat{from{transform:translate(0,0)}to{transform:translate(-18px,14px)}}
 .ap{background:#fff;border:1px solid var(--line);border-left:5px solid var(--rose);border-radius:14px;padding:12px;margin:8px 0}
 .footer-admin{text-align:center;margin:28px 0 10px;font-size:12px;color:#b49c90}
 .footer-admin button{background:none;border:0;color:#b49c90;font:500 12px Inter;cursor:pointer;text-decoration:underline}
-.toast{position:fixed;top:72px;left:50%;transform:translateX(-50%);background:#3e2f28;color:#fff;padding:10px 16px;border-radius:999px;font:600 13px Inter;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.2);animation:popIn .22s ease forwards}
+.toast{position:fixed;top:72px;left:50%;transform:translateX(-50%);background:#3e2f28;color:#fff;padding:10px 16px;border-radius:999px;font:600 13px Inter;z-index:10000;box-shadow:0 8px 24px rgba(0,0,0,.22);animation:popCenter .22s ease both}
 </style>
 </head>
 <body>
@@ -101,8 +108,9 @@ nav button.on{background:var(--rose-l);color:#5a3d34}nav span{display:block;font
     <small id="subTitle">Estúdio de Unhas</small>
   </div>
   <div class="hdr-r">
+    <button class="pill-btn" data-a="storyModal">✨ Quem sou eu?</button>
     <a class="pill-btn" id="hdrInsta" target="_blank" rel="noopener">Instagram</a>
-    <button class="pill-btn pri" id="hdrAuth" data-a="authModal">Entrar</button>
+    <button class="pill-btn pri" data-a="go" data-t="cart">Agendar</button>
   </div>
 </header>
 
@@ -111,7 +119,6 @@ nav button.on{background:var(--rose-l);color:#5a3d34}nav span{display:block;font
 <nav id="nv"></nav>
 <div id="m"></div>
 
-<script type="module" src="./supabase-config.js"></script>
 <script>
 const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0'),
 iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`,
@@ -126,8 +133,8 @@ dg=s=>String(s||'').replace(/\D/g,''),today=()=>iso(new Date()),curMonth=()=>tod
 const SC={Agendado:'#b08968',Confirmado:'#5f8d4e','Em atendimento':'#3d85c6',Concluído:'#7e6bc4',Cancelado:'#aaa'};
 const CATS=['Todos','Alongamento','Gel','Manicure/Pedicure','Nail Art'];
 
-let db,idb,cart=[],appliedCoupon=null,sbSession=null,sbProfile=null,adminUnlocked=false;
-let S={mode:'client',tab:'cat',catFilter:'Todos',portFilter:'Todos',cur:today(),selSlot:'',aTab:'ag',aDate:today(),aMonth:curMonth(),aName:'',aPhone:''};
+let db,idb,cart=[],appliedCoupon=null,adminUnlocked=false;
+let S={mode:'client',tab:'cat',catFilter:'Todos',portFilter:'Todos',cur:today(),selSlot:'',aTab:'ag',aDate:today(),aMonth:curMonth(),aName:'',aPhone:'',clientSearch:''};
 
 const def=()=>({
   studio:{
@@ -137,7 +144,9 @@ const def=()=>({
     pixKey:'',
     mpLink:'',
     mpNote:'Sinal de reserva via Mercado Pago ou Pix (envie o comprovante no WhatsApp).',
-    policy:'Reagendamentos gratuitos até 12h antes do horário marcado.'
+    policy:'Reagendamentos gratuitos até 12h antes do horário marcado. Sem conta obrigatória — o comprovante oficial é confirmado no WhatsApp.',
+    aboutTitle:'Quem sou eu & a história do estúdio',
+    aboutText:'Sou a Jessica, apaixonada por cuidar de unhas com calma, técnica e acabamento natural.\n\nO Jessica Nails Design nasceu para ser um refúgio acolhedor onde você desacelera, toma um café e sai com as mãos impecáveis — com higiene rigorosa, durabilidade e respeito ao seu tempo.'
   },
   services:[
     ['Manicure',40,45,'Manicure/Pedicure','Cutilagem e esmaltação tradicional',''],
@@ -158,10 +167,11 @@ const def=()=>({
   loyalty:{goal:10,reward:'1 Manicure ou R$ 40 OFF'},
   settings:{days:[1,2,3,4,5,6],start:'08:00',end:'18:00',bs:'12:00',be:'13:00',slot:30},
   blockedDates:[],
+  clients:[],
   appts:[]
 });
 
-const idbOpen=()=>new Promise((ok,no)=>{const r=indexedDB.open('jessica-nails-v4',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const idbOpen=()=>new Promise((ok,no)=>{const r=indexedDB.open('jessica-nails-v7',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const idbGet=()=>new Promise((ok,no)=>{const r=idb.transaction('kv').objectStore('kv').get('db');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const idbPut=v=>new Promise((ok,no)=>{const t=idb.transaction('kv','readwrite');t.objectStore('kv').put(v,'db');t.oncomplete=ok;t.onerror=()=>no(t.error)});
 
@@ -172,11 +182,10 @@ function toast(msg){
   clearTimeout(toastT);toastT=setTimeout(()=>el.remove(),2600);
 }
 async function save(){try{await idbPut(JSON.parse(JSON.stringify(db)))}catch{}}
-function isAdminUser(){return adminUnlocked || sbProfile?.role === 'admin'}
 
-async function uploadOrCompressImage(file,folder='portfolio'){
-  if(!file)return '';
-  const dataUrl=await new Promise((ok,no)=>{
+function compressImage(file){
+  if(!file)return Promise.resolve('');
+  return new Promise((ok,no)=>{
     const r=new FileReader();
     r.onload=()=>{
       const img=new Image();
@@ -192,20 +201,22 @@ async function uploadOrCompressImage(file,folder='portfolio'){
     };
     r.onerror=no;r.readAsDataURL(file);
   });
-  // Tentativa opcional no Supabase Storage se houver cliente exposto
-  try{
-    const sb=window.JessicaSupabase?.client;
-    if(sb?.storage){
-      const blob=await(await fetch(dataUrl)).blob();
-      const path=`${folder}/${uid()}.jpg`;
-      const {error}=await sb.storage.from('portfolio').upload(path,blob,{contentType:'image/jpeg',upsert:false});
-      if(!error){
-        const {data}=sb.storage.from('portfolio').getPublicUrl(path);
-        if(data?.publicUrl)return data.publicUrl;
-      }
-    }
-  }catch{}
-  return dataUrl;
+}
+
+function upsertClientFromAppt(ap){
+  const key=dg(ap.ph)||ap.name.toLowerCase();
+  if(!key)return;
+  let cl=db.clients.find(c=>(dg(c.phone)&&dg(c.phone)===dg(ap.ph))||c.name.toLowerCase()===ap.name.toLowerCase());
+  if(!cl){
+    cl={id:uid(),name:ap.name,phone:ap.ph,lastService:ap.sv,lastDate:ap.date,visits:1,notes:''};
+    db.clients.unshift(cl);
+  }else{
+    cl.name=ap.name||cl.name;
+    cl.phone=ap.ph||cl.phone;
+    cl.lastService=ap.sv;
+    cl.lastDate=ap.date;
+    cl.visits=db.appts.filter(a=>a.st!=='Cancelado'&&((dg(a.ph)&&dg(a.ph)===dg(cl.phone))||a.name.toLowerCase()===cl.name.toLowerCase())).length||1;
+  }
 }
 
 function actAppts(){return db.appts.filter(a=>a.st!=='Cancelado')}
@@ -229,16 +240,10 @@ function freeSlots(date){
   }
   return res;
 }
-function clientStamps(){
-  const email=sbSession?.user?.email?.toLowerCase()||'';
-  const done=db.appts.filter(a=>a.st==='Concluído'&&(email?((a.email||'').toLowerCase()===email):true));
-  return done.length % db.loyalty.goal;
-}
 function buildWaLink(ap,kind='confirm'){
-  const phone=dg(ap.ph && kind!=='confirm' ? ap.ph : (db.studio.whatsapp||'5535999999999'));
   const targetPhone=kind==='confirm'?dg(db.studio.whatsapp||'5535999999999'):dg(ap.ph||db.studio.whatsapp);
   const msgs={
-    confirm:[`Olá Jessica! Quero confirmar meu atendimento:`,`• Cliente: ${ap.name}`,`• Data: ${br(ap.date)} às ${ap.s}–${ap.e}`,`• Serviços: ${ap.sv}`,ap.coupon?`• Cupom: ${ap.coupon}`:'',`• Total: ${R(ap.v)} (${ap.payStatus||'Pendente'})`].filter(Boolean).join('\n'),
+    confirm:[`Olá Jessica! Quero confirmar meu atendimento:`,`• Cliente: ${ap.name}`,`• WhatsApp: ${ap.ph}`,`• Data: ${br(ap.date)} às ${ap.s}–${ap.e}`,`• Serviços: ${ap.sv}`,ap.coupon?`• Cupom: ${ap.coupon}`:'',`• Total: ${R(ap.v)} (${ap.payStatus||'Pendente'})`].filter(Boolean).join('\n'),
     remind:`Oi ${ap.name}! Passando para lembrar do seu horário amanhã (${br(ap.date)}) às ${ap.s} na Jessica Nails Design. Tudo certo?`,
     way:`Oi ${ap.name}! A Jessica já está te aguardando / a caminho para o seu atendimento das ${ap.s}.`,
     return:`Oi ${ap.name}! Já faz um tempinho do seu último atendimento (${ap.sv}). Vamos agendar sua manutenção?`
@@ -246,32 +251,10 @@ function buildWaLink(ap,kind='confirm'){
   return `https://wa.me/${targetPhone}?text=${encodeURIComponent(msgs[kind]||msgs.confirm)}`;
 }
 
-async function trySyncSupabase(){
-  const api=window.JessicaSupabase;
-  if(!api)return;
-  try{
-    const info=await api.getSessionAndProfile();
-    sbSession=info.session;sbProfile=info.profile;
-    updateHdr();
-    if(!sbSession)return;
-    const [svcs,cfg]=await Promise.all([api.fetchActiveServices().catch(()=>null),api.fetchSettings().catch(()=>null)]);
-    if(Array.isArray(svcs)&&svcs.length){
-      db.services=svcs.map(x=>({id:x.id||uid(),n:x.name||'Serviço',p:typeof x.price_cents==='number'?x.price_cents/100:(+x.p||0),d:+x.duration_minutes||60,cat:'Gel',desc:'Atendimento com hora marcada',img:x.imageUrl||'',active:true}));
-    }
-    if(cfg){
-      db.settings={...db.settings,start:(cfg.work_start||db.settings.start).slice(0,5),end:(cfg.work_end||db.settings.end).slice(0,5),bs:(cfg.break_start||db.settings.bs).slice(0,5),be:(cfg.break_end||db.settings.be).slice(0,5),slot:+cfg.slot_minutes||db.settings.slot};
-    }
-    await save();render();
-  }catch{}
-}
-
 function updateHdr(){
   $('#hdrInsta').href=db.studio.instagram||'https://instagram.com/';
-  const b=$('#hdrAuth'),sub=$('#subTitle');
-  if(S.mode==='admin'){sub.textContent='Painel da Jessica';b.textContent='Ver site';b.dataset.a='exitAdmin';return}
-  sub.textContent='Estúdio de Unhas';
-  if(sbSession){b.textContent=(sbProfile?.full_name||sbSession.user.email).split(' ')[0];b.dataset.a='accountModal'}
-  else{b.textContent='Entrar / Criar';b.dataset.a='authModal'}
+  const sub=$('#subTitle');
+  sub.textContent=S.mode==='admin'?'Painel da Jessica':'Estúdio de Unhas';
 }
 
 function render(){
@@ -279,8 +262,8 @@ function render(){
   const app=$('#app'),nv=$('#nv'),cb=$('#cartBar');
   if(S.mode==='admin'){
     cb.innerHTML='';
-    nv.innerHTML=[['ag','📅','Agenda'],['svc','💅','Catálogo'],['port','🖼️','Portfólio'],['mkt','🎟️','Cupons'],['fin','💰','Financeiro']].map(([k,i,t])=>`<button class="${S.aTab===k?'on':''}" data-a="aTab" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
-    app.innerHTML={ag:adminAg,svc:adminSvc,port:adminPort,mkt:adminMkt,fin:adminFin}[S.aTab]();
+    nv.innerHTML=[['ag','📅','Agenda'],['cli','👩‍💼','Clientes'],['svc','💅','Catálogo'],['port','🖼️','Portfólio'],['mkt','🎟️','Cupons'],['fin','⚙️','Ajustes']].map(([k,i,t])=>`<button class="${S.aTab===k?'on':''}" data-a="aTab" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
+    app.innerHTML={ag:adminAg,cli:adminCli,svc:adminSvc,port:adminPort,mkt:adminMkt,fin:adminFin}[S.aTab]();
     return;
   }
   nv.innerHTML=[['cat','💅','Catálogo'],['port','🖼️','Portfólio'],['cart','🛍️','Carrinho'+(cart.length?` (${cart.length})`:'')],[ 'fid','✨','Fidelidade'],['me','📋','Horários']].map(([k,i,t])=>`<button class="${S.tab===k?'on':''}" data-a="go" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
@@ -294,21 +277,24 @@ function render(){
 
 function viewCat(){
   const list=db.services.filter(s=>s.active!==false&&(S.catFilter==='Todos'||s.cat===S.catFilter));
+  const activeCoupons=db.coupons.filter(c=>c.active);
   return `
   <div class="hero">
+    <button class="story-pill" data-a="storyModal">✨ Quem sou eu? · Conheça a história</button>
     <h1>Suas unhas impecáveis, no seu tempo.</h1>
-    <p>Escolha seus serviços, confira o portfólio, aplique cupons e confirme direto no WhatsApp.</p>
+    <p>Escolha seus serviços, confira o portfólio, aplique cupons e confirme direto no WhatsApp — sem precisar criar conta.</p>
     <div class="tb" style="margin-top:12px">
       <button class="pill-btn pri" data-a="go" data-t="port">🖼️ Ver portfólio</button>
       <a class="pill-btn" href="${esc(db.studio.instagram||'https://instagram.com/')}" target="_blank" rel="noopener">Instagram</a>
     </div>
   </div>
+  ${activeCoupons.length?`<div class="card" style="padding:12px 14px"><div class="tb" style="margin:0"><b>🎟️ Cupons ativos:</b> ${activeCoupons.map(c=>`<span class="badge ok">${esc(c.code)}</span>`).join(' ')}</div></div>`:''}
   <h2>Catálogo de serviços</h2>
   <div class="chips">${CATS.map(c=>`<button class="chip ${S.catFilter===c?'on':''}" data-a="catFilter" data-v="${c}">${c}</button>`).join('')}</div>
   <div class="grid">
-    ${list.map(s=>{
+    ${list.map((s,idx)=>{
       const added=cart.some(c=>c.id===s.id);
-      return `<div class="svc-card ${added?'in-cart':''}">
+      return `<div class="svc-card ${added?'in-cart':''}" style="animation-delay:${Math.min(idx*45,260)}ms">
         ${s.img?`<img class="thumb" src="${esc(s.img)}" alt="${esc(s.n)}" data-a="zoom" data-src="${esc(s.img)}">`:`<div class="thumb-ph">Jessica Nails Design</div>`}
         <div class="pad">
           <div class="svc-top"><div><span class="badge rose">${esc(s.cat||'Gel')}</span><div class="svc-name" style="margin-top:4px">${esc(s.n)}</div><div class="svc-meta">${esc(s.desc||'')} · ${s.d} min</div></div><div class="svc-price">${R(s.p)}</div></div>
@@ -325,11 +311,12 @@ function viewPort(){
   return `<h2>Portfólio</h2><p>Toque em qualquer foto para ampliar.</p>
   <div class="chips">${CATS.map(c=>`<button class="chip ${S.portFilter===c?'on':''}" data-a="portFilter" data-v="${c}">${c}</button>`).join('')}</div>
   <div class="grid">
-    ${list.map(p=>`<div class="port-card">
+    ${list.map((p,idx)=>`<div class="port-card" style="animation-delay:${Math.min(idx*45,260)}ms">
       ${p.img?`<img class="thumb" src="${esc(p.img)}" alt="${esc(p.title)}" data-a="zoom" data-src="${esc(p.img)}">`:`<div class="thumb-ph">Foto em breve</div>`}
       <div class="pad"><span class="badge rose" style="align-self:flex-start">${esc(p.cat||'Nail Art')}</span><div class="svc-name">${esc(p.title)}</div><div class="svc-meta">${esc(p.notes||'')}</div></div>
     </div>`).join('')}
-  </div>`;
+  </div>
+  <div class="footer-admin"><button data-a="openAdmin">🔒 Área da Jessica</button></div>`;
 }
 
 function viewCart(){
@@ -352,8 +339,8 @@ function viewCart(){
     <label>Horários livres (${dur} min${endEst?` · término ~${endEst}`:''})</label>
     <div class="slots">${sl.map(h=>`<button class="slot ${S.selSlot===h?'on':''}" data-a="pickSlot" data-h="${h}">${h}</button>`).join('')||'<p>Sem horários livres neste dia.</p>'}</div>
     <div class="g2">
-      <div><label>Seu nome *</label><input id="cName" value="${esc(S.aName||sbProfile?.full_name||'')}"></div>
-      <div><label>Seu WhatsApp *</label><input id="cPhone" type="tel" value="${esc(S.aPhone||'')}"></div>
+      <div><label>Seu nome *</label><input id="cName" value="${esc(S.aName||'')}"></div>
+      <div><label>Seu telefone / WhatsApp *</label><input id="cPhone" type="tel" placeholder="(35) 99999-9999" value="${esc(S.aPhone||'')}"></div>
     </div>
   </div>
   <div class="card">
@@ -371,9 +358,10 @@ function viewCart(){
 }
 
 function viewFid(){
-  const goal=db.loyalty.goal,count=clientStamps();
-  return `<h2>Cartão Fidelidade</h2><p>A cada atendimento concluído, 1 selo. Meta: <b>${esc(db.loyalty.reward)}</b>.</p>
-  <div class="card"><div class="row"><b>Seus selos</b><span class="badge rose">${count} / ${goal}</span></div><div class="stamps">${Array.from({length:goal}).map((_,i)=>`<div class="stamp ${i<count?'on':''}">${i<count?'★':'·'}</div>`).join('')}</div></div>`;
+  const goal=db.loyalty.goal;
+  const doneCount=db.appts.filter(a=>a.st==='Concluído').length % goal;
+  return `<h2>Cartão Fidelidade</h2><p>A cada atendimento concluído no estúdio, 1 selo. Meta: <b>${esc(db.loyalty.reward)}</b>.</p>
+  <div class="card"><div class="row"><b>Selos do aparelho</b><span class="badge rose">${doneCount} / ${goal}</span></div><div class="stamps">${Array.from({length:goal}).map((_,i)=>`<div class="stamp ${i<doneCount?'on':''}">${i<doneCount?'★':'·'}</div>`).join('')}</div><small style="color:var(--muted)">Dica: o controle oficial de fidelidade também é acompanhado pela Jessica no WhatsApp.</small></div>`;
 }
 
 function viewMe(){
@@ -381,19 +369,19 @@ function viewMe(){
   return `<h2>Meus horários</h2>
   ${list.map(a=>`<div class="ap" style="border-left-color:${SC[a.st]||'#b08968'}">
     <div class="row" style="padding:0"><b>${br(a.date)} · ${a.s}–${a.e}</b><span class="badge">${esc(a.st)}</span></div>
-    <small style="color:var(--muted)">${esc(a.sv)} · <b>${R(a.v)}</b> · ${esc(a.payStatus||'Pendente')}</small>
+    <small style="color:var(--muted)">${esc(a.name)} · ${esc(a.ph)} · ${esc(a.sv)} · <b>${R(a.v)}</b></small>
     <div class="tb" style="margin-top:8px"><a class="btn sm ok" href="${buildWaLink(a,'confirm')}" target="_blank" rel="noopener">📲 Confirmar no WhatsApp</a></div>
   </div>`).join('')||'<div class="card"><p>Nenhum agendamento ainda.</p></div>'}`;
 }
 
-// ---------- Admin ----------
 function adminAg(){
   const list=db.appts.filter(a=>!S.aDate||a.date===S.aDate).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s));
   return `<h2>Agenda</h2>
-  <div class="tb"><input type="date" value="${S.aDate}" data-a="aPickDate" style="width:auto"><button class="btn sm" data-a="aAllDates">Todos</button><button class="btn sm soft" data-a="blockModal">🚫 Bloquear data</button></div>
+  <div class="tb"><input type="date" value="${S.aDate}" data-a="aPickDate" style="width:auto"><button class="btn sm" data-a="aAllDates">Todos</button><button class="btn sm soft" data-a="blockModal">🚫 Bloquear data</button><button class="btn sm" data-a="exitAdmin">Ver site</button></div>
   ${db.blockedDates.length?`<div class="tb">${db.blockedDates.map(d=>`<span class="badge warn">Bloqueado: ${br(d)} <button style="border:0;background:none;cursor:pointer" data-a="unblockDate" data-d="${d}">×</button></span>`).join('')}</div>`:''}
   ${list.map(a=>`<div class="ap" style="border-left-color:${SC[a.st]||'#b08968'}">
-    <b>${br(a.date)} ${a.s}–${a.e} — ${esc(a.name)}</b><div style="font-size:13px;color:var(--muted)">${esc(a.sv)} · ${R(a.v)} · <span class="badge">${esc(a.st)}</span> <span class="badge ok">${esc(a.payStatus||'Pendente')}</span></div>
+    <b>${br(a.date)} ${a.s}–${a.e} — ${esc(a.name)}</b> <span class="badge">${esc(a.ph||'')}</span>
+    <div style="font-size:13px;color:var(--muted)">${esc(a.sv)} · ${R(a.v)} · <span class="badge">${esc(a.st)}</span> <span class="badge ok">${esc(a.payStatus||'Pendente')}</span></div>
     <div class="tb" style="margin-top:8px">
       <button class="btn sm" data-a="setSt" data-id="${a.id}" data-st="Confirmado">Confirmar</button>
       <button class="btn sm ok" data-a="setSt" data-id="${a.id}" data-st="Concluído">Concluir (+selo)</button>
@@ -403,6 +391,21 @@ function adminAg(){
       <a class="btn sm" href="${buildWaLink(a,'return')}" target="_blank" rel="noopener">Retorno</a>
     </div>
   </div>`).join('')||'<p>Sem agendamentos.</p>'}`;
+}
+
+function adminCli(){
+  const q=(S.clientSearch||'').toLowerCase().trim();
+  const list=db.clients.filter(c=>!q||c.name.toLowerCase().includes(q)||dg(c.phone).includes(dg(q))||(c.lastService||'').toLowerCase().includes(q));
+  return `<h2>Clientes (${db.clients.length})</h2>
+  <div class="tb"><input placeholder="Buscar por nome, telefone ou atendimento..." value="${esc(S.clientSearch)}" data-a="clientSearch"></div>
+  ${list.map(c=>`<div class="card">
+    <div class="row" style="padding:0"><div><b>${esc(c.name)}</b><br><small style="color:var(--muted)">📞 ${esc(c.phone||'-')} · ${c.visits||1} visita(s)</small></div><span class="badge rose">${esc(c.lastService||'Atendimento')}</span></div>
+    <small style="color:var(--muted)">Última data: ${br(c.lastDate||'')}${c.notes?` · Obs: ${esc(c.notes)}`:''}</small>
+    <div class="tb" style="margin-top:8px">
+      <button class="btn sm soft" data-a="editClientNote" data-id="${c.id}">Editar obs</button>
+      <a class="btn sm ok" href="https://wa.me/${dg(c.phone||db.studio.whatsapp)}" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>`).join('')||'<div class="card"><p>Quando alguém fizer um agendamento, já aparece aqui automaticamente.</p></div>'}`;
 }
 
 function adminSvc(){
@@ -460,13 +463,21 @@ function adminFin(){
     <div class="stat"><small>Pendente</small><b>${R(sum(x=>!x.payStatus||x.payStatus==='Pendente'))}</b></div>
     <div class="stat"><small>Atendimentos</small><b>${mList.length}</b></div>
   </div>
-  <div class="card"><h3 style="margin-top:0">Ajustes do Estúdio</h3><form data-f="studioSave">
+  <div class="card"><h3 style="margin-top:0">Backup do Estúdio (Somente Admin)</h3>
+    <div class="tb">
+      <button class="btn soft sm" data-a="exportBackup">⬇️ Baixar backup JSON</button>
+      <label class="btn sm" style="margin:0;cursor:pointer">⬆️ Restaurar JSON<input type="file" accept="application/json" data-a="importBackup" style="display:none"></label>
+    </div>
+  </div>
+  <div class="card"><h3 style="margin-top:0">História & Ajustes do Estúdio</h3><form data-f="studioSave">
+    <label>Título "Quem sou eu?"</label><input name="aboutTitle" value="${esc(st.aboutTitle||'')}">
+    <label>Historinha do estúdio</label><textarea name="aboutText">${esc(st.aboutText||'')}</textarea>
     <label>WhatsApp (DDI+DDD)</label><input name="whatsapp" value="${esc(st.whatsapp)}">
     <label>Instagram</label><input name="instagram" value="${esc(st.instagram)}">
     <label>Chave Pix</label><input name="pixKey" value="${esc(st.pixKey)}">
     <label>Link Mercado Pago</label><input name="mpLink" value="${esc(st.mpLink)}">
     <label>Texto pagamento</label><input name="mpNote" value="${esc(st.mpNote)}">
-    <label>Política de reagendamento</label><input name="policy" value="${esc(st.policy)}">
+    <label>Política</label><input name="policy" value="${esc(st.policy)}">
     <label>PIN da Área da Jessica</label><input name="adminPin" value="${esc(st.adminPin)}">
     <button class="btn pri" style="margin-top:12px">Salvar ajustes</button>
   </form></div>`;
@@ -475,19 +486,15 @@ function adminFin(){
 const modal=h=>$('#m').innerHTML=`<div class="mb" onclick="if(event.target===this)this.remove()"><div class="md">${h}</div></div>`;
 const closeModal=()=>$('#m').innerHTML='';
 
-function authModal(canSkip=true){
-  modal(`<h2>Entrar ou cadastrar</h2><p>Acesse seus horários e selos de fidelidade.</p>
-  <form data-f="loginForm">
-    <label>E-mail</label><input name="email" type="email" required>
-    <label>Senha</label><input name="password" type="password" required>
-    <div class="tb" style="margin-top:14px"><button class="btn pri">Entrar</button><button type="button" class="btn soft" data-a="signupModal">Criar conta</button>${canSkip?'<button type="button" class="btn" data-a="cx">Continuar sem conta</button>':''}</div>
-  </form>`);
-}
-function signupModal(){
-  modal(`<h2>Criar conta</h2><form data-f="signupForm"><label>Nome</label><input name="fullName" required><label>E-mail</label><input name="email" type="email" required><label>Senha (mín. 6)</label><input name="password" type="password" minlength="6" required><div class="tb" style="margin-top:14px"><button class="btn pri">Cadastrar</button><button type="button" class="btn" data-a="cx">Voltar</button></div></form>`);
-}
-function accountModal(){
-  modal(`<h2>Minha conta</h2><p><b>${esc(sbProfile?.full_name||'Cliente')}</b><br>${esc(sbSession?.user?.email||'')}</p><div class="tb"><button class="btn dg" data-a="logout">Sair</button><button class="btn" data-a="cx">Fechar</button></div>`);
+function storyModal(){
+  const st=db.studio;
+  modal(`<h2>${esc(st.aboutTitle||'Quem sou eu')}</h2>
+  <div class="story-quote">${esc(st.aboutText||'')}</div>
+  <div class="tb" style="margin-top:14px">
+    <a class="btn soft" href="${esc(st.instagram||'https://instagram.com/')}" target="_blank" rel="noopener">Instagram</a>
+    <button class="btn pri" data-a="goCatClose">Escolher serviços</button>
+    <button class="btn" data-a="cx">Fechar</button>
+  </div>`);
 }
 function adminPinModal(){
   modal(`<h2>Área da Jessica</h2><p>Digite a senha de administradora.</p><form data-f="adminPinForm"><label>PIN</label><input name="pin" type="password" required autofocus><div class="tb" style="margin-top:14px"><button class="btn pri">Desbloquear</button><button type="button" class="btn" data-a="cx">Cancelar</button></div></form>`);
@@ -507,15 +514,14 @@ document.addEventListener('click',async e=>{
   const t=e.target.closest('[data-a]');if(!t)return;
   const a=t.dataset.a,id=t.dataset.id;
   if(a==='go'){S.tab=t.dataset.t;window.scrollTo(0,0);render()}
+  if(a==='goCatClose'){S.mode='client';S.tab='cat';closeModal();render()}
   if(a==='aTab'){S.aTab=t.dataset.t;window.scrollTo(0,0);render()}
   if(a==='catFilter'){S.catFilter=t.dataset.v;render()}
   if(a==='portFilter'){S.portFilter=t.dataset.v;render()}
+  if(a==='storyModal')storyModal();
   if(a==='zoom')modal(`<img class="lightbox-img" src="${esc(t.dataset.src)}"><div class="tb" style="margin-top:12px"><button class="btn full" data-a="cx">Fechar</button></div>`);
   if(a==='cx')closeModal();
-  if(a==='authModal')authModal(true);
-  if(a==='signupModal')signupModal();
-  if(a==='accountModal')accountModal();
-  if(a==='openAdmin'){if(isAdminUser()){S.mode='admin';S.aTab='ag';render()}else adminPinModal()}
+  if(a==='openAdmin'){if(adminUnlocked){S.mode='admin';S.aTab='ag';render()}else adminPinModal()}
   if(a==='exitAdmin'){S.mode='client';S.tab='cat';render()}
   if(a==='toggleCart'){const i=cart.findIndex(x=>x.id===id);if(i>=0)cart.splice(i,1);else{const s=db.services.find(x=>x.id===id);if(s)cart.push(s);toast('Adicionado ao carrinho')}render()}
   if(a==='pickSlot'){S.selSlot=t.dataset.h;render()}
@@ -523,24 +529,38 @@ document.addEventListener('click',async e=>{
   if(a==='applyCoupon'){const code=($('#cupInput')?.value||'').trim().toUpperCase();const c=db.coupons.find(x=>x.active&&x.code.toUpperCase()===code);if(!c)return toast('Cupom inválido');appliedCoupon=c;toast('Cupom aplicado!');render()}
   if(a==='confirmAndWa'){
     const name=($('#cName')?.value||'').trim(),phone=($('#cPhone')?.value||'').trim();
-    if(!S.selSlot)return toast('Escolha um horário');if(!name||!phone)return toast('Preencha nome e WhatsApp');
+    if(!S.selSlot)return toast('Escolha um horário');if(!name||!phone)return toast('Preencha nome e telefone');
     S.aName=name;S.aPhone=phone;
     const {dur,total}=cartTotals();
-    const ap={id:uid(),date:S.cur,s:S.selSlot,e:ft(tm(S.selSlot)+dur),name,ph:phone,email:sbSession?.user?.email||'',sv:cart.map(x=>x.n).join(' + '),v:total,coupon:appliedCoupon?.code||'',payStatus:'Pendente',st:'Agendado'};
-    db.appts.push(ap);await save();cart=[];appliedCoupon=null;S.selSlot='';S.tab='me';
+    const ap={id:uid(),date:S.cur,s:S.selSlot,e:ft(tm(S.selSlot)+dur),name,ph:phone,sv:cart.map(x=>x.n).join(' + '),v:total,coupon:appliedCoupon?.code||'',payStatus:'Pendente',st:'Agendado'};
+    db.appts.push(ap);
+    upsertClientFromAppt(ap);
+    await save();
+    cart=[];appliedCoupon=null;S.selSlot='';S.tab='me';
     window.open(buildWaLink(ap,'confirm'),'_blank','noopener');
-    toast('✓ Agendado e enviado ao WhatsApp!');render();
+    toast('✓ Agendado e salvo na lista de clientes!');render();
   }
   if(a==='setSt'){const ap=db.appts.find(x=>x.id===id);if(ap){ap.st=t.dataset.st;await save();toast('Status: '+t.dataset.st);render()}}
   if(a==='aAllDates'){S.aDate='';render()}
   if(a==='blockModal'){const d=prompt('Data para bloquear (AAAA-MM-DD):',S.aDate||today());if(d&&!db.blockedDates.includes(d)){db.blockedDates.push(d);await save();toast('Data bloqueada');render()}}
   if(a==='unblockDate'){db.blockedDates=db.blockedDates.filter(x=>x!==t.dataset.d);await save();render()}
+  if(a==='editClientNote'){const c=db.clients.find(x=>x.id===id);if(!c)return;const note=prompt('Observação da cliente:',c.notes||'');if(note!==null){c.notes=note.trim();await save();toast('Observação salva');render()}}
   if(a==='editSvc')editSvcModal(id);
   if(a==='delSvc'){db.services=db.services.filter(x=>x.id!==id);await save();render()}
   if(a==='delPort'){db.portfolio=db.portfolio.filter(x=>x.id!==id);await save();render()}
   if(a==='toggleCup'){const c=db.coupons.find(x=>x.id===id);if(c){c.active=!c.active;await save();render()}}
   if(a==='delCoupon'){db.coupons=db.coupons.filter(x=>x.id!==id);await save();render()}
-  if(a==='logout'){try{await window.JessicaSupabase?.signOut?.()}catch{}sbSession=null;sbProfile=null;closeModal();render()}
+  if(a==='exportBackup'){
+    const blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(blob);
+    const link=document.createElement('a');link.href=url;link.download=`jessica-nails-backup-${today()}.json`;link.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    toast('Backup baixado!');
+  }
+});
+
+document.addEventListener('input',e=>{
+  if(e.target.dataset.a==='clientSearch'){S.clientSearch=e.target.value;render()}
 });
 
 document.addEventListener('change',async e=>{
@@ -549,16 +569,18 @@ document.addEventListener('change',async e=>{
   if(t.dataset.a==='aPickDate'){S.aDate=t.value;render()}
   if(t.dataset.a==='aPickMonth'){S.aMonth=t.value;render()}
   if(t.dataset.a==='setPay'){const ap=db.appts.find(x=>x.id===t.dataset.id);if(ap){ap.payStatus=t.value;await save();toast('Pagamento: '+t.value);render()}}
+  if(t.dataset.a==='importBackup'&&t.files?.[0]){
+    try{const parsed=JSON.parse(await t.files[0].text());db={...def(),...parsed};await save();toast('Backup restaurado!');render()}
+    catch{toast('Arquivo JSON inválido')}
+  }
 });
 
 document.addEventListener('submit',async e=>{
   e.preventDefault();const form=e.target,f=Object.fromEntries(new FormData(form)),k=form.dataset.f;
-  if(k==='loginForm'){try{await window.JessicaSupabase.signInWithEmail(f.email.trim(),f.password);closeModal();await trySyncSupabase();toast('Bem-vinda!')}catch{toast('E-mail ou senha inválidos')}}
-  if(k==='signupForm'){try{await window.JessicaSupabase.signUpClient({email:f.email.trim(),password:f.password,fullName:f.fullName.trim()});closeModal();toast('Conta criada!')}catch(err){toast(err?.message||'Erro ao cadastrar')}}
   if(k==='adminPinForm'){if(f.pin===db.studio.adminPin){adminUnlocked=true;closeModal();S.mode='admin';S.aTab='ag';toast('Área da Jessica liberada');render()}else toast('PIN incorreto')}
-  if(k==='svcAdd'){const img=await uploadOrCompressImage(form.querySelector('[name=imgFile]')?.files?.[0],'services');db.services.unshift({id:uid(),n:f.n.trim(),cat:f.cat,p:+f.p,d:+f.d,desc:f.desc.trim(),img,active:true});await save();toast('Serviço salvo');render()}
+  if(k==='svcAdd'){const img=await compressImage(form.querySelector('[name=imgFile]')?.files?.[0]);db.services.unshift({id:uid(),n:f.n.trim(),cat:f.cat,p:+f.p,d:+f.d,desc:f.desc.trim(),img,active:true});await save();toast('Serviço salvo');render()}
   if(k==='svcEdit'){const s=db.services.find(x=>x.id===f.id);if(s){s.n=f.n.trim();s.cat=f.cat;s.p=+f.p;s.d=+f.d;s.desc=f.desc.trim();await save();closeModal();toast('Serviço atualizado');render()}}
-  if(k==='portAdd'){const img=await uploadOrCompressImage(form.querySelector('[name=imgFile]')?.files?.[0],'portfolio');db.portfolio.unshift({id:uid(),title:f.title.trim(),cat:f.cat,notes:f.notes.trim(),img});await save();toast('Foto publicada');render()}
+  if(k==='portAdd'){const img=await compressImage(form.querySelector('[name=imgFile]')?.files?.[0]);db.portfolio.unshift({id:uid(),title:f.title.trim(),cat:f.cat,notes:f.notes.trim(),img});await save();toast('Foto publicada');render()}
   if(k==='cupAdd'){db.coupons.push({id:uid(),code:f.code.trim().toUpperCase(),type:f.type,value:+f.value,desc:f.desc.trim(),active:true});await save();toast('Cupom criado');render()}
   if(k==='studioSave'){db.studio={...db.studio,...f};await save();toast('Ajustes salvos');render()}
 });
@@ -566,8 +588,6 @@ document.addEventListener('submit',async e=>{
 (async()=>{
   try{idb=await idbOpen();db={...def(),...(await idbGet()||{})};if(!await idbGet())await save()}catch{db=def()}
   render();
-  if(!sessionStorage.getItem('jnd_welcomed')){sessionStorage.setItem('jnd_welcomed','1');authModal(true)}
-  setTimeout(trySyncSupabase,200);
 })();
 </script>
 </body>
