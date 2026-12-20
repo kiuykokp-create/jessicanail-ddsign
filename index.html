@@ -19,7 +19,7 @@
   --r:18px;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 112px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;padding:env(safe-area-inset-top) 0 116px}
 header{position:sticky;top:0;z-index:10;background:rgba(252,248,245,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .brand{cursor:pointer}.brand b{font:700 21px 'Cormorant Garamond',serif;letter-spacing:1.5px;display:block;color:#5a3d34;line-height:1}.brand small{letter-spacing:3.5px;font-size:10px;color:var(--muted);text-transform:uppercase}
 .hdr-r{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
@@ -30,11 +30,14 @@ h1,h2,h3{font-family:'Cormorant Garamond',serif;margin:0 0 8px;color:#4f352c}
 h1{font-size:31px;line-height:1.1}h2{font-size:26px}h3{font-size:20px;margin-top:16px}
 p{margin:6px 0;color:var(--muted)}
 .hero{background:linear-gradient(135deg,#f8ece6 0%,#edd1ca 100%);border-radius:24px;padding:22px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
-.hero p{color:#6a5146;max-width:560px}
+.hero p{color:#6a5146;max-width:580px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.chip{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 12.5px Inter;color:var(--muted);cursor:pointer}
+.chip.on{background:#4f352c;color:#fff;border-color:#4f352c}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .svc-card,.port-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between}
 .svc-card.in-cart{border-color:var(--rose);background:#fff9f8}
-.thumb{width:100%;height:165px;object-fit:cover;background:var(--nude);display:block}
+.thumb{width:100%;height:168px;object-fit:cover;background:var(--nude);display:block;cursor:zoom-in}
 .thumb-ph{width:100%;height:130px;background:linear-gradient(135deg,#f5e7e4,#efe0d5);display:flex;align-items:center;justify-content:center;color:#8a6a5e;font:600 13px Inter}
 .pad{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
 .svc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
@@ -52,14 +55,14 @@ p{margin:6px 0;color:var(--muted)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);margin-bottom:12px}
 .cards-stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}
-.stat small{color:var(--muted);display:block;font-size:12px}.stat b{font-size:22px;color:#4f352c}
+.stat small{color:var(--muted);display:block;font-size:12px}.stat b{font-size:21px;color:#4f352c}
 .stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
 .stamp{aspect-ratio:1;border-radius:14px;border:1.5px dashed #d8c2b7;display:flex;align-items:center;justify-content:center;font-size:20px;color:#cbb2a6;background:#fdfaf7}
 .stamp.on{border:1.5px solid var(--rose);background:var(--rose-l);color:var(--rose-d)}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:0}
 .badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:600;background:var(--nude);color:#6b4a40}
-.badge.ok{background:var(--ok-l);color:var(--ok)}.badge.rose{background:var(--rose-l);color:var(--rose-d)}
+.badge.ok{background:var(--ok-l);color:var(--ok)}.badge.rose{background:var(--rose-l);color:var(--rose-d)}.badge.warn{background:#fdecea;color:var(--warn)}
 .slots{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .slot{padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;font:600 13px Inter;cursor:pointer}
 .slot.on{background:var(--rose);color:#fff;border-color:var(--rose)}
@@ -74,45 +77,21 @@ nav button{flex:1;border:0;background:none;padding:6px 2px;font:600 11px Inter;c
 nav button:active{transform:scale(.94)}
 nav button.on{background:var(--rose-l);color:#5a3d34}nav span{display:block;font-size:18px;margin-bottom:2px}
 
-/* Popup sempre no centro com destaque e blur */
-.mb{
-  position:fixed;
-  inset:0;
-  background:rgba(30,20,16,.55);
-  backdrop-filter:blur(6px);
-  -webkit-backdrop-filter:blur(6px);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:16px;
-  z-index:40;
-  animation:fadeIn .25s ease forwards;
-}
-.md{
-  background:var(--bg);
-  width:100%;
-  max-width:440px;
-  max-height:90vh;
-  overflow:auto;
-  padding:22px 20px;
-  border-radius:24px;
-  box-shadow:0 20px 60px rgba(30,20,16,.28);
-  border:1px solid rgba(255,255,255,.7);
-  animation:popIn .32s cubic-bezier(.16,1,.3,1) forwards;
-}
+.mb{position:fixed;inset:0;background:rgba(30,20,16,.58);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px;z-index:40;animation:fadeIn .25s ease forwards}
+.md{background:var(--bg);width:100%;max-width:480px;max-height:90vh;overflow:auto;padding:22px 20px;border-radius:24px;box-shadow:0 20px 60px rgba(30,20,16,.28);border:1px solid rgba(255,255,255,.7);animation:popIn .3s cubic-bezier(.16,1,.3,1) forwards}
+.lightbox-img{width:100%;max-height:70vh;object-fit:contain;border-radius:16px;background:#1d1512}
 
-/* Animações suaves */
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
-@keyframes popIn{from{opacity:0;transform:scale(.9) translateY(14px)}to{opacity:1;transform:scale(1) translateY(0)}}
-@keyframes slideUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-.hero,.svc-card,.port-card,.card,.ap{animation:slideUp .35s ease backwards}
-.btn,.pill-btn,.slot{transition:transform .12s ease,background .2s ease,box-shadow .2s ease}
+@keyframes popIn{from{opacity:0;transform:scale(.92) translateY(12px)}to{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes slideUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.hero,.svc-card,.port-card,.card,.ap{animation:slideUp .32s ease backwards}
+.btn,.pill-btn,.slot{transition:transform .12s ease,background .2s ease}
 .btn:active,.pill-btn:active,.slot:active{transform:scale(.96)}
 
 .ap{background:#fff;border:1px solid var(--line);border-left:5px solid var(--rose);border-radius:14px;padding:12px;margin:8px 0}
 .footer-admin{text-align:center;margin:28px 0 10px;font-size:12px;color:#b49c90}
 .footer-admin button{background:none;border:0;color:#b49c90;font:500 12px Inter;cursor:pointer;text-decoration:underline}
-.toast{position:fixed;top:72px;left:50%;transform:translateX(-50%);background:#3e2f28;color:#fff;padding:10px 16px;border-radius:999px;font:600 13px Inter;z-index:50;box-shadow:0 8px 24px rgba(0,0,0,.2);animation:popIn .25s ease forwards}
+.toast{position:fixed;top:72px;left:50%;transform:translateX(-50%);background:#3e2f28;color:#fff;padding:10px 16px;border-radius:999px;font:600 13px Inter;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.2);animation:popIn .22s ease forwards}
 </style>
 </head>
 <body>
@@ -142,32 +121,35 @@ tm=t=>{const[h,m]=String(t||'00:00').split(':');return(+h||0)*60+(+m||0)},
 ft=m=>pad(Math.floor(m/60))+':'+pad(m%60),
 esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),
 uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6),
-dg=s=>String(s||'').replace(/\D/g,''),today=()=>iso(new Date());
+dg=s=>String(s||'').replace(/\D/g,''),today=()=>iso(new Date()),curMonth=()=>today().slice(0,7);
 
 const SC={Agendado:'#b08968',Confirmado:'#5f8d4e','Em atendimento':'#3d85c6',Concluído:'#7e6bc4',Cancelado:'#aaa'};
+const CATS=['Todos','Alongamento','Gel','Manicure/Pedicure','Nail Art'];
 
 let db,idb,cart=[],appliedCoupon=null,sbSession=null,sbProfile=null,adminUnlocked=false;
-let S={mode:'client',tab:'cat',cur:today(),selSlot:'',aTab:'ag',aDate:today(),aName:'',aPhone:'',lastAppt:null};
+let S={mode:'client',tab:'cat',catFilter:'Todos',portFilter:'Todos',cur:today(),selSlot:'',aTab:'ag',aDate:today(),aMonth:curMonth(),aName:'',aPhone:''};
 
 const def=()=>({
   studio:{
     whatsapp:'5535999999999',
     instagram:'https://instagram.com/',
     adminPin:'885951',
+    pixKey:'',
     mpLink:'',
-    mpNote:'Sinal de reserva via Mercado Pago (envie o comprovante no WhatsApp).'
+    mpNote:'Sinal de reserva via Mercado Pago ou Pix (envie o comprovante no WhatsApp).',
+    policy:'Reagendamentos gratuitos até 12h antes do horário marcado.'
   },
   services:[
-    ['Manicure',40,45,'Cutilagem e esmaltação tradicional',''],
-    ['Pedicure',45,60,'Cuidado completo para os pés',''],
-    ['Esmaltação em gel — mãos',80,60,'Brilho intenso e alta durabilidade',''],
-    ['Alongamento de unhas',180,150,'Estrutura natural e resistente',''],
-    ['Manutenção de alongamento',120,120,'Renovação e nivelamento',''],
-    ['Nail art',20,30,'Decoração personalizada','']
-  ].map(([n,p,d,desc,img])=>({id:uid(),n,p,d,desc,img,active:true})),
+    ['Manicure',40,45,'Manicure/Pedicure','Cutilagem e esmaltação tradicional',''],
+    ['Pedicure',45,60,'Manicure/Pedicure','Cuidado completo para os pés',''],
+    ['Esmaltação em gel — mãos',80,60,'Gel','Brilho intenso e alta durabilidade',''],
+    ['Alongamento de unhas',180,150,'Alongamento','Estrutura natural e resistente',''],
+    ['Manutenção de alongamento',120,120,'Alongamento','Renovação e nivelamento',''],
+    ['Nail art',20,30,'Nail Art','Decoração personalizada','']
+  ].map(([n,p,d,cat,desc,img])=>({id:uid(),n,p,d,cat,desc,img,active:true})),
   portfolio:[
-    {id:uid(),title:'Amendoada Nude Rosé',tag:'Alongamento',img:'',notes:'Acabamento natural com brilho gel'},
-    {id:uid(),title:'Francesinha Clássica',tag:'Esmaltação em gel',img:'',notes:'Delicada para o dia a dia'}
+    {id:uid(),title:'Amendoada Nude Rosé',cat:'Alongamento',img:'',notes:'Acabamento natural com brilho gel'},
+    {id:uid(),title:'Francesinha Clássica',cat:'Gel',img:'',notes:'Delicada para o dia a dia'}
   ],
   coupons:[
     {id:uid(),code:'BEMVINDA10',type:'pct',value:10,active:true,desc:'10% OFF na primeira visita'},
@@ -175,10 +157,11 @@ const def=()=>({
   ],
   loyalty:{goal:10,reward:'1 Manicure ou R$ 40 OFF'},
   settings:{days:[1,2,3,4,5,6],start:'08:00',end:'18:00',bs:'12:00',be:'13:00',slot:30},
+  blockedDates:[],
   appts:[]
 });
 
-const idbOpen=()=>new Promise((ok,no)=>{const r=indexedDB.open('jessica-nails-v3',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const idbOpen=()=>new Promise((ok,no)=>{const r=indexedDB.open('jessica-nails-v4',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const idbGet=()=>new Promise((ok,no)=>{const r=idb.transaction('kv').objectStore('kv').get('db');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const idbPut=v=>new Promise((ok,no)=>{const t=idb.transaction('kv','readwrite');t.objectStore('kv').put(v,'db');t.oncomplete=ok;t.onerror=()=>no(t.error)});
 
@@ -188,19 +171,17 @@ function toast(msg){
   const el=document.createElement('div');el.className='toast';el.textContent=msg;document.body.appendChild(el);
   clearTimeout(toastT);toastT=setTimeout(()=>el.remove(),2600);
 }
-async function save(){try{await idbPut(JSON.parse(JSON.stringify(db)))}catch(e){}}
-
+async function save(){try{await idbPut(JSON.parse(JSON.stringify(db)))}catch{}}
 function isAdminUser(){return adminUnlocked || sbProfile?.role === 'admin'}
 
-function fileToDataUrl(file){
-  return new Promise((ok,no)=>{
-    if(!file)return ok('');
+async function uploadOrCompressImage(file,folder='portfolio'){
+  if(!file)return '';
+  const dataUrl=await new Promise((ok,no)=>{
     const r=new FileReader();
     r.onload=()=>{
       const img=new Image();
       img.onload=()=>{
-        const c=document.createElement('canvas');
-        const max=900;
+        const c=document.createElement('canvas');const max=900;
         let w=img.width,h=img.height;
         if(w>max||h>max){if(w>h){h=Math.round(h*max/w);w=max}else{w=Math.round(w*max/h);h=max}}
         c.width=w;c.height=h;c.getContext('2d').drawImage(img,0,0,w,h);
@@ -211,6 +192,20 @@ function fileToDataUrl(file){
     };
     r.onerror=no;r.readAsDataURL(file);
   });
+  // Tentativa opcional no Supabase Storage se houver cliente exposto
+  try{
+    const sb=window.JessicaSupabase?.client;
+    if(sb?.storage){
+      const blob=await(await fetch(dataUrl)).blob();
+      const path=`${folder}/${uid()}.jpg`;
+      const {error}=await sb.storage.from('portfolio').upload(path,blob,{contentType:'image/jpeg',upsert:false});
+      if(!error){
+        const {data}=sb.storage.from('portfolio').getPublicUrl(path);
+        if(data?.publicUrl)return data.publicUrl;
+      }
+    }
+  }catch{}
+  return dataUrl;
 }
 
 function actAppts(){return db.appts.filter(a=>a.st!=='Cancelado')}
@@ -222,6 +217,7 @@ function cartTotals(){
   return {sub,dur,disc,total:Math.max(0,sub-disc)};
 }
 function freeSlots(date){
+  if(db.blockedDates.includes(date))return[];
   const s=db.settings,d=new Date(date+'T12:00:00').getDay();
   if(!s.days.includes(d))return[];
   const busy=actAppts().filter(a=>a.date===date),res=[];
@@ -238,19 +234,16 @@ function clientStamps(){
   const done=db.appts.filter(a=>a.st==='Concluído'&&(email?((a.email||'').toLowerCase()===email):true));
   return done.length % db.loyalty.goal;
 }
-function buildWaLink(ap){
-  const phone=dg(db.studio.whatsapp||'5535999999999');
-  const txt=[
-    `Olá Jessica! Quero confirmar meu atendimento:`,
-    `• Cliente: ${ap.name}`,
-    `• WhatsApp: ${ap.ph}`,
-    `• Data: ${br(ap.date)} às ${ap.s}`,
-    `• Serviços: ${ap.sv}`,
-    ap.coupon?`• Cupom: ${ap.coupon}`:'',
-    `• Total: ${R(ap.v)}`,
-    ap.payNote?`• Pagamento: ${ap.payNote}`:''
-  ].filter(Boolean).join('\n');
-  return `https://wa.me/${phone}?text=${encodeURIComponent(txt)}`;
+function buildWaLink(ap,kind='confirm'){
+  const phone=dg(ap.ph && kind!=='confirm' ? ap.ph : (db.studio.whatsapp||'5535999999999'));
+  const targetPhone=kind==='confirm'?dg(db.studio.whatsapp||'5535999999999'):dg(ap.ph||db.studio.whatsapp);
+  const msgs={
+    confirm:[`Olá Jessica! Quero confirmar meu atendimento:`,`• Cliente: ${ap.name}`,`• Data: ${br(ap.date)} às ${ap.s}–${ap.e}`,`• Serviços: ${ap.sv}`,ap.coupon?`• Cupom: ${ap.coupon}`:'',`• Total: ${R(ap.v)} (${ap.payStatus||'Pendente'})`].filter(Boolean).join('\n'),
+    remind:`Oi ${ap.name}! Passando para lembrar do seu horário amanhã (${br(ap.date)}) às ${ap.s} na Jessica Nails Design. Tudo certo?`,
+    way:`Oi ${ap.name}! A Jessica já está te aguardando / a caminho para o seu atendimento das ${ap.s}.`,
+    return:`Oi ${ap.name}! Já faz um tempinho do seu último atendimento (${ap.sv}). Vamos agendar sua manutenção?`
+  };
+  return `https://wa.me/${targetPhone}?text=${encodeURIComponent(msgs[kind]||msgs.confirm)}`;
 }
 
 async function trySyncSupabase(){
@@ -263,7 +256,7 @@ async function trySyncSupabase(){
     if(!sbSession)return;
     const [svcs,cfg]=await Promise.all([api.fetchActiveServices().catch(()=>null),api.fetchSettings().catch(()=>null)]);
     if(Array.isArray(svcs)&&svcs.length){
-      db.services=svcs.map(x=>({id:x.id||uid(),n:x.name||'Serviço',p:typeof x.price_cents==='number'?x.price_cents/100:(+x.p||0),d:+x.duration_minutes||60,desc:'Atendimento com hora marcada',img:x.imageUrl||'',active:true}));
+      db.services=svcs.map(x=>({id:x.id||uid(),n:x.name||'Serviço',p:typeof x.price_cents==='number'?x.price_cents/100:(+x.p||0),d:+x.duration_minutes||60,cat:'Gel',desc:'Atendimento com hora marcada',img:x.imageUrl||'',active:true}));
     }
     if(cfg){
       db.settings={...db.settings,start:(cfg.work_start||db.settings.start).slice(0,5),end:(cfg.work_end||db.settings.end).slice(0,5),bs:(cfg.break_start||db.settings.bs).slice(0,5),be:(cfg.break_end||db.settings.be).slice(0,5),slot:+cfg.slot_minutes||db.settings.slot};
@@ -286,8 +279,8 @@ function render(){
   const app=$('#app'),nv=$('#nv'),cb=$('#cartBar');
   if(S.mode==='admin'){
     cb.innerHTML='';
-    nv.innerHTML=[['ag','📅','Agenda'],['svc','💅','Catálogo'],['port','🖼️','Portfólio'],['mkt','🎟️','Cupons'],['cfg','⚙️','Ajustes']].map(([k,i,t])=>`<button class="${S.aTab===k?'on':''}" data-a="aTab" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
-    app.innerHTML={ag:adminAg,svc:adminSvc,port:adminPort,mkt:adminMkt,cfg:adminCfg}[S.aTab]();
+    nv.innerHTML=[['ag','📅','Agenda'],['svc','💅','Catálogo'],['port','🖼️','Portfólio'],['mkt','🎟️','Cupons'],['fin','💰','Financeiro']].map(([k,i,t])=>`<button class="${S.aTab===k?'on':''}" data-a="aTab" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
+    app.innerHTML={ag:adminAg,svc:adminSvc,port:adminPort,mkt:adminMkt,fin:adminFin}[S.aTab]();
     return;
   }
   nv.innerHTML=[['cat','💅','Catálogo'],['port','🖼️','Portfólio'],['cart','🛍️','Carrinho'+(cart.length?` (${cart.length})`:'')],[ 'fid','✨','Fidelidade'],['me','📋','Horários']].map(([k,i,t])=>`<button class="${S.tab===k?'on':''}" data-a="go" data-t="${k}"><span>${i}</span>${t}</button>`).join('');
@@ -300,7 +293,7 @@ function render(){
 }
 
 function viewCat(){
-  const list=db.services.filter(s=>s.active!==false);
+  const list=db.services.filter(s=>s.active!==false&&(S.catFilter==='Todos'||s.cat===S.catFilter));
   return `
   <div class="hero">
     <h1>Suas unhas impecáveis, no seu tempo.</h1>
@@ -311,13 +304,14 @@ function viewCat(){
     </div>
   </div>
   <h2>Catálogo de serviços</h2>
+  <div class="chips">${CATS.map(c=>`<button class="chip ${S.catFilter===c?'on':''}" data-a="catFilter" data-v="${c}">${c}</button>`).join('')}</div>
   <div class="grid">
     ${list.map(s=>{
       const added=cart.some(c=>c.id===s.id);
       return `<div class="svc-card ${added?'in-cart':''}">
-        ${s.img?`<img class="thumb" src="${esc(s.img)}" alt="${esc(s.n)}">`:`<div class="thumb-ph">Jessica Nails Design</div>`}
+        ${s.img?`<img class="thumb" src="${esc(s.img)}" alt="${esc(s.n)}" data-a="zoom" data-src="${esc(s.img)}">`:`<div class="thumb-ph">Jessica Nails Design</div>`}
         <div class="pad">
-          <div class="svc-top"><div><div class="svc-name">${esc(s.n)}</div><div class="svc-meta">${esc(s.desc||'')} · ${s.d} min</div></div><div class="svc-price">${R(s.p)}</div></div>
+          <div class="svc-top"><div><span class="badge rose">${esc(s.cat||'Gel')}</span><div class="svc-name" style="margin-top:4px">${esc(s.n)}</div><div class="svc-meta">${esc(s.desc||'')} · ${s.d} min</div></div><div class="svc-price">${R(s.p)}</div></div>
           <button class="btn ${added?'soft':'pri'} sm full" data-a="toggleCart" data-id="${s.id}">${added?'✓ No carrinho (remover)':'+ Adicionar'}</button>
         </div>
       </div>`;
@@ -327,15 +321,13 @@ function viewCat(){
 }
 
 function viewPort(){
-  return `<h2>Portfólio</h2><p>Inspirações reais feitas no estúdio.</p>
-  <div class="grid" style="margin-top:12px">
-    ${db.portfolio.map(p=>`<div class="port-card">
-      ${p.img?`<img class="thumb" src="${esc(p.img)}" alt="${esc(p.title)}">`:`<div class="thumb-ph">Foto em breve</div>`}
-      <div class="pad">
-        <span class="badge rose" style="align-self:flex-start">${esc(p.tag||'Nail Art')}</span>
-        <div class="svc-name">${esc(p.title)}</div>
-        <div class="svc-meta">${esc(p.notes||'')}</div>
-      </div>
+  const list=db.portfolio.filter(p=>S.portFilter==='Todos'||p.cat===S.portFilter);
+  return `<h2>Portfólio</h2><p>Toque em qualquer foto para ampliar.</p>
+  <div class="chips">${CATS.map(c=>`<button class="chip ${S.portFilter===c?'on':''}" data-a="portFilter" data-v="${c}">${c}</button>`).join('')}</div>
+  <div class="grid">
+    ${list.map(p=>`<div class="port-card">
+      ${p.img?`<img class="thumb" src="${esc(p.img)}" alt="${esc(p.title)}" data-a="zoom" data-src="${esc(p.img)}">`:`<div class="thumb-ph">Foto em breve</div>`}
+      <div class="pad"><span class="badge rose" style="align-self:flex-start">${esc(p.cat||'Nail Art')}</span><div class="svc-name">${esc(p.title)}</div><div class="svc-meta">${esc(p.notes||'')}</div></div>
     </div>`).join('')}
   </div>`;
 }
@@ -344,6 +336,7 @@ function viewCart(){
   if(!cart.length)return `<h2>Carrinho vazio</h2><p>Adicione serviços do catálogo para agendar.</p><button class="btn pri" data-a="go" data-t="cat">Ver catálogo</button>`;
   const {sub,dur,disc,total}=cartTotals();
   const sl=freeSlots(S.cur);
+  const endEst=S.selSlot?ft(tm(S.selSlot)+dur):'';
   return `
   <h2>Finalizar agendamento</h2>
   <div class="card">
@@ -351,15 +344,12 @@ function viewCart(){
   </div>
   <div class="card">
     <h3 style="margin-top:0">Cupom</h3>
-    <div class="tb" style="flex-wrap:nowrap">
-      <input id="cupInput" placeholder="Ex: BEMVINDA10" value="${esc(appliedCoupon?.code||'')}">
-      <button class="btn soft" data-a="applyCoupon">Aplicar</button>
-    </div>
+    <div class="tb" style="flex-wrap:nowrap"><input id="cupInput" placeholder="Ex: BEMVINDA10" value="${esc(appliedCoupon?.code||'')}"><button class="btn soft" data-a="applyCoupon">Aplicar</button></div>
   </div>
   <div class="card">
     <h3 style="margin-top:0">Data, horário e seus dados</h3>
     <label>Data</label><input type="date" value="${S.cur}" min="${today()}" data-a="pickDate">
-    <label>Horários livres (${dur} min)</label>
+    <label>Horários livres (${dur} min${endEst?` · término ~${endEst}`:''})</label>
     <div class="slots">${sl.map(h=>`<button class="slot ${S.selSlot===h?'on':''}" data-a="pickSlot" data-h="${h}">${h}</button>`).join('')||'<p>Sem horários livres neste dia.</p>'}</div>
     <div class="g2">
       <div><label>Seu nome *</label><input id="cName" value="${esc(S.aName||sbProfile?.full_name||'')}"></div>
@@ -372,28 +362,27 @@ function viewCart(){
     <div class="row" style="font-size:18px"><b>Total</b><b>${R(total)}</b></div>
     <p style="font-size:13px">${esc(db.studio.mpNote||'')}</p>
     <div class="tb">
-      ${db.studio.mpLink?`<a class="btn mp" href="${esc(db.studio.mpLink)}" target="_blank" rel="noopener">💳 Pagar / Sinal no Mercado Pago</a>`:''}
+      ${db.studio.mpLink?`<a class="btn mp" href="${esc(db.studio.mpLink)}" target="_blank" rel="noopener">💳 Mercado Pago</a>`:''}
+      ${db.studio.pixKey?`<button class="btn soft" data-a="copyPix">📋 Copiar Pix</button>`:''}
       <button class="btn ok full" data-a="confirmAndWa">📲 Confirmar e abrir WhatsApp</button>
     </div>
+    <small style="color:var(--muted)">${esc(db.studio.policy||'')}</small>
   </div>`;
 }
 
 function viewFid(){
   const goal=db.loyalty.goal,count=clientStamps();
   return `<h2>Cartão Fidelidade</h2><p>A cada atendimento concluído, 1 selo. Meta: <b>${esc(db.loyalty.reward)}</b>.</p>
-  <div class="card">
-    <div class="row"><b>Seus selos</b><span class="badge rose">${count} / ${goal}</span></div>
-    <div class="stamps">${Array.from({length:goal}).map((_,i)=>`<div class="stamp ${i<count?'on':''}">${i<count?'★':'·'}</div>`).join('')}</div>
-  </div>`;
+  <div class="card"><div class="row"><b>Seus selos</b><span class="badge rose">${count} / ${goal}</span></div><div class="stamps">${Array.from({length:goal}).map((_,i)=>`<div class="stamp ${i<count?'on':''}">${i<count?'★':'·'}</div>`).join('')}</div></div>`;
 }
 
 function viewMe(){
   const list=db.appts.slice().sort((a,b)=>(b.date+b.s).localeCompare(a.date+a.s));
   return `<h2>Meus horários</h2>
   ${list.map(a=>`<div class="ap" style="border-left-color:${SC[a.st]||'#b08968'}">
-    <div class="row" style="padding:0"><b>${br(a.date)} às ${a.s}</b><span class="badge">${esc(a.st)}</span></div>
-    <small style="color:var(--muted)">${esc(a.sv)} · <b>${R(a.v)}</b></small>
-    <div class="tb" style="margin-top:8px"><a class="btn sm ok" href="${buildWaLink(a)}" target="_blank" rel="noopener">📲 Confirmar no WhatsApp</a></div>
+    <div class="row" style="padding:0"><b>${br(a.date)} · ${a.s}–${a.e}</b><span class="badge">${esc(a.st)}</span></div>
+    <small style="color:var(--muted)">${esc(a.sv)} · <b>${R(a.v)}</b> · ${esc(a.payStatus||'Pendente')}</small>
+    <div class="tb" style="margin-top:8px"><a class="btn sm ok" href="${buildWaLink(a,'confirm')}" target="_blank" rel="noopener">📲 Confirmar no WhatsApp</a></div>
   </div>`).join('')||'<div class="card"><p>Nenhum agendamento ainda.</p></div>'}`;
 }
 
@@ -401,30 +390,35 @@ function viewMe(){
 function adminAg(){
   const list=db.appts.filter(a=>!S.aDate||a.date===S.aDate).sort((a,b)=>(a.date+a.s).localeCompare(b.date+b.s));
   return `<h2>Agenda</h2>
-  <div class="tb"><input type="date" value="${S.aDate}" data-a="aPickDate" style="width:auto"><button class="btn sm" data-a="aAllDates">Todos</button></div>
+  <div class="tb"><input type="date" value="${S.aDate}" data-a="aPickDate" style="width:auto"><button class="btn sm" data-a="aAllDates">Todos</button><button class="btn sm soft" data-a="blockModal">🚫 Bloquear data</button></div>
+  ${db.blockedDates.length?`<div class="tb">${db.blockedDates.map(d=>`<span class="badge warn">Bloqueado: ${br(d)} <button style="border:0;background:none;cursor:pointer" data-a="unblockDate" data-d="${d}">×</button></span>`).join('')}</div>`:''}
   ${list.map(a=>`<div class="ap" style="border-left-color:${SC[a.st]||'#b08968'}">
-    <b>${br(a.date)} ${a.s} — ${esc(a.name)}</b><div style="font-size:13px;color:var(--muted)">${esc(a.sv)} · ${R(a.v)} · <span class="badge">${esc(a.st)}</span></div>
+    <b>${br(a.date)} ${a.s}–${a.e} — ${esc(a.name)}</b><div style="font-size:13px;color:var(--muted)">${esc(a.sv)} · ${R(a.v)} · <span class="badge">${esc(a.st)}</span> <span class="badge ok">${esc(a.payStatus||'Pendente')}</span></div>
     <div class="tb" style="margin-top:8px">
       <button class="btn sm" data-a="setSt" data-id="${a.id}" data-st="Confirmado">Confirmar</button>
       <button class="btn sm ok" data-a="setSt" data-id="${a.id}" data-st="Concluído">Concluir (+selo)</button>
-      <a class="btn sm ok" href="${buildWaLink(a)}" target="_blank" rel="noopener">WhatsApp</a>
+      <select class="btn sm" style="width:auto" data-a="setPay" data-id="${a.id}">${['Pendente','Sinal','Pago'].map(ps=>`<option ${a.payStatus===ps?'selected':''}>${ps}</option>`).join('')}</select>
+      <a class="btn sm ok" href="${buildWaLink(a,'remind')}" target="_blank" rel="noopener">Lembrete</a>
+      <a class="btn sm soft" href="${buildWaLink(a,'way')}" target="_blank" rel="noopener">A caminho</a>
+      <a class="btn sm" href="${buildWaLink(a,'return')}" target="_blank" rel="noopener">Retorno</a>
     </div>
   </div>`).join('')||'<p>Sem agendamentos.</p>'}`;
 }
 
 function adminSvc(){
-  return `<h2>Catálogo (Fotos + Preços)</h2>
+  return `<h2>Catálogo</h2>
   <div class="card"><form data-f="svcAdd" class="g2">
     <div><label>Nome</label><input name="n" required></div>
+    <div><label>Categoria</label><select name="cat">${CATS.filter(c=>c!=='Todos').map(c=>`<option>${c}</option>`).join('')}</select></div>
     <div><label>Preço (R$)</label><input name="p" type="number" step="0.01" required></div>
     <div><label>Duração (min)</label><input name="d" type="number" value="60" required></div>
-    <div><label>Foto do catálogo</label><input name="imgFile" type="file" accept="image/*"></div>
-    <div style="grid-column:1/-1"><label>Descrição</label><input name="desc"></div>
+    <div><label>Foto</label><input name="imgFile" type="file" accept="image/*"></div>
+    <div><label>Descrição</label><input name="desc"></div>
     <button class="btn pri sm">+ Salvar serviço</button>
   </form></div>
   <div class="grid">${db.services.map(s=>`<div class="svc-card">
-    ${s.img?`<img class="thumb" src="${esc(s.img)}">`:`<div class="thumb-ph">Sem foto</div>`}
-    <div class="pad"><b>${esc(s.n)}</b><small style="color:var(--muted)">${R(s.p)} · ${s.d} min</small><button class="btn sm dg" data-a="delSvc" data-id="${s.id}">Excluir</button></div>
+    ${s.img?`<img class="thumb" src="${esc(s.img)}" data-a="zoom" data-src="${esc(s.img)}">`:`<div class="thumb-ph">Sem foto</div>`}
+    <div class="pad"><b>${esc(s.n)}</b><small style="color:var(--muted)">${esc(s.cat||'Gel')} · ${R(s.p)} · ${s.d} min</small><div class="tb"><button class="btn sm soft" data-a="editSvc" data-id="${s.id}">Editar</button><button class="btn sm dg" data-a="delSvc" data-id="${s.id}">Excluir</button></div></div>
   </div>`).join('')}</div>`;
 }
 
@@ -432,13 +426,13 @@ function adminPort(){
   return `<h2>Portfólio (Somente Admin)</h2>
   <div class="card"><form data-f="portAdd" class="g2">
     <div><label>Título</label><input name="title" required></div>
-    <div><label>Categoria</label><input name="tag" value="Nail Art"></div>
-    <div style="grid-column:1/-1"><label>Foto do trabalho</label><input name="imgFile" type="file" accept="image/*" required></div>
+    <div><label>Categoria</label><select name="cat">${CATS.filter(c=>c!=='Todos').map(c=>`<option>${c}</option>`).join('')}</select></div>
+    <div style="grid-column:1/-1"><label>Foto</label><input name="imgFile" type="file" accept="image/*" required></div>
     <div style="grid-column:1/-1"><label>Observação</label><input name="notes"></div>
-    <button class="btn pri sm">+ Publicar no portfólio</button>
+    <button class="btn pri sm">+ Publicar</button>
   </form></div>
   <div class="grid">${db.portfolio.map(p=>`<div class="port-card">
-    ${p.img?`<img class="thumb" src="${esc(p.img)}">`:`<div class="thumb-ph">Sem foto</div>`}
+    ${p.img?`<img class="thumb" src="${esc(p.img)}" data-a="zoom" data-src="${esc(p.img)}">`:`<div class="thumb-ph">Sem foto</div>`}
     <div class="pad"><b>${esc(p.title)}</b><button class="btn sm dg" data-a="delPort" data-id="${p.id}">Remover</button></div>
   </div>`).join('')}</div>`;
 }
@@ -452,136 +446,119 @@ function adminMkt(){
     <div><label>Descrição</label><input name="desc"></div>
     <button class="btn pri sm">Criar cupom</button>
   </form></div>
-  ${db.coupons.map(c=>`<div class="card row"><div><b>${esc(c.code)}</b> · ${c.type==='pct'?c.value+'%':R(c.value)}</div><button class="btn sm dg" data-a="delCoupon" data-id="${c.id}">Excluir</button></div>`).join('')}`;
+  ${db.coupons.map(c=>`<div class="card row"><div><b>${esc(c.code)}</b> · ${c.type==='pct'?c.value+'%':R(c.value)} <span class="badge ${c.active?'ok':''}">${c.active?'Ativo':'Pausado'}</span></div><div class="tb"><button class="btn sm" data-a="toggleCup" data-id="${c.id}">${c.active?'Pausar':'Ativar'}</button><button class="btn sm dg" data-a="delCoupon" data-id="${c.id}">Excluir</button></div></div>`).join('')}`;
 }
 
-function adminCfg(){
+function adminFin(){
+  const mList=db.appts.filter(a=>a.st!=='Cancelado'&&(!S.aMonth||a.date.startsWith(S.aMonth)));
+  const sum=fn=>mList.filter(fn).reduce((s,x)=>s+(+x.v||0),0);
   const st=db.studio;
-  return `<h2>Ajustes do Estúdio</h2>
-  <div class="card"><form data-f="studioSave">
-    <label>WhatsApp do estúdio (com DDI + DDD)</label><input name="whatsapp" value="${esc(st.whatsapp)}">
-    <label>Link do Instagram</label><input name="instagram" value="${esc(st.instagram)}">
-    <label>Link de pagamento Mercado Pago</label><input name="mpLink" value="${esc(st.mpLink)}" placeholder="https://mpago.la/...">
-    <label>Texto sobre pagamento/sinal</label><input name="mpNote" value="${esc(st.mpNote)}">
-    <label>PIN / Senha da Área da Jessica</label><input name="adminPin" value="${esc(st.adminPin)}">
+  return `<h2>Financeiro & Ajustes</h2>
+  <div class="tb"><label style="margin:0">Mês:</label><input type="month" value="${S.aMonth}" data-a="aPickMonth" style="width:auto"></div>
+  <div class="cards-stat">
+    <div class="stat"><small>Recebido (Pago/Sinal)</small><b>${R(sum(x=>x.payStatus==='Pago'||x.payStatus==='Sinal'))}</b></div>
+    <div class="stat"><small>Pendente</small><b>${R(sum(x=>!x.payStatus||x.payStatus==='Pendente'))}</b></div>
+    <div class="stat"><small>Atendimentos</small><b>${mList.length}</b></div>
+  </div>
+  <div class="card"><h3 style="margin-top:0">Ajustes do Estúdio</h3><form data-f="studioSave">
+    <label>WhatsApp (DDI+DDD)</label><input name="whatsapp" value="${esc(st.whatsapp)}">
+    <label>Instagram</label><input name="instagram" value="${esc(st.instagram)}">
+    <label>Chave Pix</label><input name="pixKey" value="${esc(st.pixKey)}">
+    <label>Link Mercado Pago</label><input name="mpLink" value="${esc(st.mpLink)}">
+    <label>Texto pagamento</label><input name="mpNote" value="${esc(st.mpNote)}">
+    <label>Política de reagendamento</label><input name="policy" value="${esc(st.policy)}">
+    <label>PIN da Área da Jessica</label><input name="adminPin" value="${esc(st.adminPin)}">
     <button class="btn pri" style="margin-top:12px">Salvar ajustes</button>
   </form></div>`;
 }
 
-// ---------- Modals ----------
 const modal=h=>$('#m').innerHTML=`<div class="mb" onclick="if(event.target===this)this.remove()"><div class="md">${h}</div></div>`;
 const closeModal=()=>$('#m').innerHTML='';
 
 function authModal(canSkip=true){
-  modal(`<h2>Entrar ou cadastrar</h2>
-  <p>Acesse seus horários e selos de fidelidade.</p>
+  modal(`<h2>Entrar ou cadastrar</h2><p>Acesse seus horários e selos de fidelidade.</p>
   <form data-f="loginForm">
     <label>E-mail</label><input name="email" type="email" required>
     <label>Senha</label><input name="password" type="password" required>
-    <div class="tb" style="margin-top:14px">
-      <button class="btn pri">Entrar</button>
-      <button type="button" class="btn soft" data-a="signupModal">Criar conta</button>
-      ${canSkip?'<button type="button" class="btn" data-a="cx">Continuar sem conta</button>':''}
-    </div>
+    <div class="tb" style="margin-top:14px"><button class="btn pri">Entrar</button><button type="button" class="btn soft" data-a="signupModal">Criar conta</button>${canSkip?'<button type="button" class="btn" data-a="cx">Continuar sem conta</button>':''}</div>
   </form>`);
 }
 function signupModal(){
-  modal(`<h2>Criar conta de cliente</h2>
-  <form data-f="signupForm">
-    <label>Nome completo</label><input name="fullName" required>
-    <label>E-mail</label><input name="email" type="email" required>
-    <label>Senha (mín. 6)</label><input name="password" type="password" minlength="6" required>
-    <div class="tb" style="margin-top:14px"><button class="btn pri">Cadastrar</button><button type="button" class="btn" data-a="cx">Voltar</button></div>
-  </form>`);
+  modal(`<h2>Criar conta</h2><form data-f="signupForm"><label>Nome</label><input name="fullName" required><label>E-mail</label><input name="email" type="email" required><label>Senha (mín. 6)</label><input name="password" type="password" minlength="6" required><div class="tb" style="margin-top:14px"><button class="btn pri">Cadastrar</button><button type="button" class="btn" data-a="cx">Voltar</button></div></form>`);
 }
 function accountModal(){
-  modal(`<h2>Minha conta</h2><p><b>${esc(sbProfile?.full_name||'Cliente')}</b><br>${esc(sbSession?.user?.email||'')}</p>
-  <div class="tb"><button class="btn dg" data-a="logout">Sair</button><button class="btn" data-a="cx">Fechar</button></div>`);
+  modal(`<h2>Minha conta</h2><p><b>${esc(sbProfile?.full_name||'Cliente')}</b><br>${esc(sbSession?.user?.email||'')}</p><div class="tb"><button class="btn dg" data-a="logout">Sair</button><button class="btn" data-a="cx">Fechar</button></div>`);
 }
 function adminPinModal(){
-  modal(`<h2>Área da Jessica</h2><p>Digite a senha de administradora para gerenciar fotos, catálogo, cupons e agenda.</p>
-  <form data-f="adminPinForm">
-    <label>Senha / PIN</label><input name="pin" type="password" required autofocus>
-    <div class="tb" style="margin-top:14px"><button class="btn pri">Desbloquear</button><button type="button" class="btn" data-a="cx">Cancelar</button></div>
+  modal(`<h2>Área da Jessica</h2><p>Digite a senha de administradora.</p><form data-f="adminPinForm"><label>PIN</label><input name="pin" type="password" required autofocus><div class="tb" style="margin-top:14px"><button class="btn pri">Desbloquear</button><button type="button" class="btn" data-a="cx">Cancelar</button></div></form>`);
+}
+function editSvcModal(id){
+  const s=db.services.find(x=>x.id===id);if(!s)return;
+  modal(`<h2>Editar serviço</h2><form data-f="svcEdit"><input type="hidden" name="id" value="${s.id}">
+    <label>Nome</label><input name="n" value="${esc(s.n)}" required>
+    <label>Categoria</label><select name="cat">${CATS.filter(c=>c!=='Todos').map(c=>`<option ${s.cat===c?'selected':''}>${c}</option>`).join('')}</select>
+    <div class="g2"><div><label>Preço</label><input name="p" type="number" step="0.01" value="${s.p}" required></div><div><label>Duração (min)</label><input name="d" type="number" value="${s.d}" required></div></div>
+    <label>Descrição</label><input name="desc" value="${esc(s.desc||'')}">
+    <div class="tb" style="margin-top:14px"><button class="btn pri">Salvar</button><button type="button" class="btn" data-a="cx">Cancelar</button></div>
   </form>`);
 }
 
-// ---------- Events ----------
 document.addEventListener('click',async e=>{
   const t=e.target.closest('[data-a]');if(!t)return;
   const a=t.dataset.a,id=t.dataset.id;
   if(a==='go'){S.tab=t.dataset.t;window.scrollTo(0,0);render()}
   if(a==='aTab'){S.aTab=t.dataset.t;window.scrollTo(0,0);render()}
+  if(a==='catFilter'){S.catFilter=t.dataset.v;render()}
+  if(a==='portFilter'){S.portFilter=t.dataset.v;render()}
+  if(a==='zoom')modal(`<img class="lightbox-img" src="${esc(t.dataset.src)}"><div class="tb" style="margin-top:12px"><button class="btn full" data-a="cx">Fechar</button></div>`);
   if(a==='cx')closeModal();
   if(a==='authModal')authModal(true);
   if(a==='signupModal')signupModal();
   if(a==='accountModal')accountModal();
   if(a==='openAdmin'){if(isAdminUser()){S.mode='admin';S.aTab='ag';render()}else adminPinModal()}
   if(a==='exitAdmin'){S.mode='client';S.tab='cat';render()}
-  if(a==='toggleCart'){
-    const i=cart.findIndex(x=>x.id===id);
-    if(i>=0)cart.splice(i,1);
-    else{const s=db.services.find(x=>x.id===id);if(s)cart.push(s);toast('Adicionado ao carrinho')}
-    render();
-  }
+  if(a==='toggleCart'){const i=cart.findIndex(x=>x.id===id);if(i>=0)cart.splice(i,1);else{const s=db.services.find(x=>x.id===id);if(s)cart.push(s);toast('Adicionado ao carrinho')}render()}
   if(a==='pickSlot'){S.selSlot=t.dataset.h;render()}
-  if(a==='applyCoupon'){
-    const code=($('#cupInput')?.value||'').trim().toUpperCase();
-    const c=db.coupons.find(x=>x.active&&x.code.toUpperCase()===code);
-    if(!c)return toast('Cupom inválido');
-    appliedCoupon=c;toast('Cupom aplicado!');render();
-  }
+  if(a==='copyPix'){navigator.clipboard?.writeText(db.studio.pixKey||'');toast('Chave Pix copiada!')}
+  if(a==='applyCoupon'){const code=($('#cupInput')?.value||'').trim().toUpperCase();const c=db.coupons.find(x=>x.active&&x.code.toUpperCase()===code);if(!c)return toast('Cupom inválido');appliedCoupon=c;toast('Cupom aplicado!');render()}
   if(a==='confirmAndWa'){
     const name=($('#cName')?.value||'').trim(),phone=($('#cPhone')?.value||'').trim();
-    if(!S.selSlot)return toast('Escolha um horário');
-    if(!name||!phone)return toast('Preencha nome e WhatsApp');
+    if(!S.selSlot)return toast('Escolha um horário');if(!name||!phone)return toast('Preencha nome e WhatsApp');
     S.aName=name;S.aPhone=phone;
     const {dur,total}=cartTotals();
-    const ap={id:uid(),date:S.cur,s:S.selSlot,e:ft(tm(S.selSlot)+dur),name,ph:phone,email:sbSession?.user?.email||'',sv:cart.map(x=>x.n).join(' + '),v:total,coupon:appliedCoupon?.code||'',payNote:db.studio.mpLink?'Mercado Pago / WhatsApp':'A combinar no WhatsApp',st:'Agendado'};
-    db.appts.push(ap);await save();
-    cart=[];appliedCoupon=null;S.selSlot='';S.tab='me';
-    window.open(buildWaLink(ap),'_blank','noopener');
+    const ap={id:uid(),date:S.cur,s:S.selSlot,e:ft(tm(S.selSlot)+dur),name,ph:phone,email:sbSession?.user?.email||'',sv:cart.map(x=>x.n).join(' + '),v:total,coupon:appliedCoupon?.code||'',payStatus:'Pendente',st:'Agendado'};
+    db.appts.push(ap);await save();cart=[];appliedCoupon=null;S.selSlot='';S.tab='me';
+    window.open(buildWaLink(ap,'confirm'),'_blank','noopener');
     toast('✓ Agendado e enviado ao WhatsApp!');render();
   }
   if(a==='setSt'){const ap=db.appts.find(x=>x.id===id);if(ap){ap.st=t.dataset.st;await save();toast('Status: '+t.dataset.st);render()}}
   if(a==='aAllDates'){S.aDate='';render()}
+  if(a==='blockModal'){const d=prompt('Data para bloquear (AAAA-MM-DD):',S.aDate||today());if(d&&!db.blockedDates.includes(d)){db.blockedDates.push(d);await save();toast('Data bloqueada');render()}}
+  if(a==='unblockDate'){db.blockedDates=db.blockedDates.filter(x=>x!==t.dataset.d);await save();render()}
+  if(a==='editSvc')editSvcModal(id);
   if(a==='delSvc'){db.services=db.services.filter(x=>x.id!==id);await save();render()}
   if(a==='delPort'){db.portfolio=db.portfolio.filter(x=>x.id!==id);await save();render()}
+  if(a==='toggleCup'){const c=db.coupons.find(x=>x.id===id);if(c){c.active=!c.active;await save();render()}}
   if(a==='delCoupon'){db.coupons=db.coupons.filter(x=>x.id!==id);await save();render()}
   if(a==='logout'){try{await window.JessicaSupabase?.signOut?.()}catch{}sbSession=null;sbProfile=null;closeModal();render()}
 });
 
-document.addEventListener('change',e=>{
-  if(e.target.dataset.a==='pickDate'){S.cur=e.target.value;S.selSlot='';render()}
-  if(e.target.dataset.a==='aPickDate'){S.aDate=e.target.value;render()}
+document.addEventListener('change',async e=>{
+  const t=e.target;
+  if(t.dataset.a==='pickDate'){S.cur=t.value;S.selSlot='';render()}
+  if(t.dataset.a==='aPickDate'){S.aDate=t.value;render()}
+  if(t.dataset.a==='aPickMonth'){S.aMonth=t.value;render()}
+  if(t.dataset.a==='setPay'){const ap=db.appts.find(x=>x.id===t.dataset.id);if(ap){ap.payStatus=t.value;await save();toast('Pagamento: '+t.value);render()}}
 });
 
 document.addEventListener('submit',async e=>{
   e.preventDefault();const form=e.target,f=Object.fromEntries(new FormData(form)),k=form.dataset.f;
-  if(k==='loginForm'){
-    try{await window.JessicaSupabase.signInWithEmail(f.email.trim(),f.password);closeModal();await trySyncSupabase();toast('Bem-vinda!')}
-    catch{toast('E-mail ou senha inválidos')}
-  }
-  if(k==='signupForm'){
-    try{await window.JessicaSupabase.signUpClient({email:f.email.trim(),password:f.password,fullName:f.fullName.trim()});closeModal();toast('Conta criada! Verifique seu e-mail.')}
-    catch(err){toast(err?.message||'Erro ao cadastrar')}
-  }
-  if(k==='adminPinForm'){
-    if(f.pin===db.studio.adminPin){adminUnlocked=true;closeModal();S.mode='admin';S.aTab='ag';toast('Área da Jessica liberada');render()}
-    else toast('Senha de admin incorreta');
-  }
-  if(k==='svcAdd'){
-    const file=form.querySelector('[name=imgFile]')?.files?.[0];
-    const img=await fileToDataUrl(file);
-    db.services.unshift({id:uid(),n:f.n.trim(),p:+f.p,d:+f.d,desc:f.desc.trim(),img,active:true});
-    await save();toast('Serviço salvo');render();
-  }
-  if(k==='portAdd'){
-    const file=form.querySelector('[name=imgFile]')?.files?.[0];
-    const img=await fileToDataUrl(file);
-    db.portfolio.unshift({id:uid(),title:f.title.trim(),tag:f.tag.trim()||'Nail Art',notes:f.notes.trim(),img});
-    await save();toast('Foto publicada no portfólio');render();
-  }
+  if(k==='loginForm'){try{await window.JessicaSupabase.signInWithEmail(f.email.trim(),f.password);closeModal();await trySyncSupabase();toast('Bem-vinda!')}catch{toast('E-mail ou senha inválidos')}}
+  if(k==='signupForm'){try{await window.JessicaSupabase.signUpClient({email:f.email.trim(),password:f.password,fullName:f.fullName.trim()});closeModal();toast('Conta criada!')}catch(err){toast(err?.message||'Erro ao cadastrar')}}
+  if(k==='adminPinForm'){if(f.pin===db.studio.adminPin){adminUnlocked=true;closeModal();S.mode='admin';S.aTab='ag';toast('Área da Jessica liberada');render()}else toast('PIN incorreto')}
+  if(k==='svcAdd'){const img=await uploadOrCompressImage(form.querySelector('[name=imgFile]')?.files?.[0],'services');db.services.unshift({id:uid(),n:f.n.trim(),cat:f.cat,p:+f.p,d:+f.d,desc:f.desc.trim(),img,active:true});await save();toast('Serviço salvo');render()}
+  if(k==='svcEdit'){const s=db.services.find(x=>x.id===f.id);if(s){s.n=f.n.trim();s.cat=f.cat;s.p=+f.p;s.d=+f.d;s.desc=f.desc.trim();await save();closeModal();toast('Serviço atualizado');render()}}
+  if(k==='portAdd'){const img=await uploadOrCompressImage(form.querySelector('[name=imgFile]')?.files?.[0],'portfolio');db.portfolio.unshift({id:uid(),title:f.title.trim(),cat:f.cat,notes:f.notes.trim(),img});await save();toast('Foto publicada');render()}
   if(k==='cupAdd'){db.coupons.push({id:uid(),code:f.code.trim().toUpperCase(),type:f.type,value:+f.value,desc:f.desc.trim(),active:true});await save();toast('Cupom criado');render()}
   if(k==='studioSave'){db.studio={...db.studio,...f};await save();toast('Ajustes salvos');render()}
 });
